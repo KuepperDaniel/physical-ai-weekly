@@ -1,0 +1,141 @@
+{
+  "episode_number": 5,
+  "title": "Bigger Suppliers, Task-by-Task Progress",
+  "generated_at": "2026-11-20T08:44:32.816+01:00",
+  "research_diagnostics": {
+    "scan_calls": 3,
+    "scan_calls_parsed": 3,
+    "scan_searches": 52,
+    "raw_candidates": 36,
+    "longlist_count": 29,
+    "lanes_searched": [
+      "Humanoid and general-purpose robots doing real work in factories or warehouses",
+      "Industrial robot arms, collaborative robots and automation vendors",
+      "Warehouse, fulfilment and logistics automation",
+      "Mining, construction, ports, agriculture and energy automation",
+      "AI models and software for robots aimed at industrial tasks",
+      "Deployments and rollouts announced by companies that use the technology",
+      "Funding rounds, acquisitions, partnerships and joint ventures",
+      "Robot hardware, components and supply chain",
+      "Safety standards, certification, regulation and government programmes",
+      "China, Japan and South Korea",
+      "Europe",
+      "Research papers and open-source releases with near-term industrial relevance"
+    ],
+    "scan_parse_ok": true,
+    "deepen_searches": 20,
+    "deepen_status": "completed",
+    "text_fields_with_links_stripped": 0,
+    "final_story_count": 10
+  },
+  "audit": {
+    "status": "ok",
+    "enforcement": {
+      "link_checks_unavailable": false,
+      "dead_links_removed": [],
+      "stories_dropped": [],
+      "confidence_capped": [],
+      "story_selection": {
+        "status": "ok",
+        "max_stories": 7,
+        "considered": 10,
+        "kept_count": 7,
+        "kept": [
+          {
+            "rank": 1,
+            "research_rank": 1,
+            "title": "Rockwell agrees to acquire AGILOX and expand autonomous material handling",
+            "story_of_the_week": true,
+            "reason": "Rockwell's agreement to buy AGILOX is the week's clearest strategic move, broadening a major automation supplier's material-handling offering and changing buyers' supplier options."
+          },
+          {
+            "rank": 2,
+            "research_rank": 3,
+            "title": "GlobalFoundries expands Spot inspections and schedules Atlas testing",
+            "story_of_the_week": false,
+            "reason": "GlobalFoundries supplies customer-confirmed inspection results and an expansion commitment, provided we clearly separate existing Singapore operations from planned expansion and Atlas testing."
+          },
+          {
+            "rank": 3,
+            "research_rank": 8,
+            "title": "WITRON acquires SOLWR Robotics to add mobile case picking",
+            "story_of_the_week": false,
+            "reason": "WITRON's acquisition adds a distinct warehouse-buying angle by bringing mobile case picking into an established integrator's offering for existing distribution centres."
+          },
+          {
+            "rank": 4,
+            "research_rank": 5,
+            "title": "China publishes five humanoid standards covering capability, components and training",
+            "story_of_the_week": false,
+            "reason": "China's newly effective humanoid standards introduce concrete component and training requirements that could shape supplier qualification, although their purchasing impact depends on adoption."
+          },
+          {
+            "rank": 5,
+            "research_rank": 4,
+            "title": "Genesis AI raises $500 million at a $3.5 billion valuation",
+            "story_of_the_week": false,
+            "reason": "The $500 million financing materially strengthens a potential industrial robotics supplier and earns the week's sole funding slot without implying that capital proves capability."
+          },
+          {
+            "rank": 6,
+            "research_rank": 9,
+            "title": "Mujin discloses six-robot picking installation at Green Logistics",
+            "story_of_the_week": false,
+            "reason": "The six-cell installation offers a concrete architecture for connecting automated storage to outbound pallet preparation, with performance figures clearly attributed to the supplier."
+          },
+          {
+            "rank": 7,
+            "research_rank": 10,
+            "title": "Novares publishes task-level results from Spanish humanoid factory trial",
+            "story_of_the_week": false,
+            "reason": "Novares adds customer-reported factory trial results that help buyers assess humanoid handling claims, while the short test and missing economics keep the conclusions narrow."
+          }
+        ],
+        "cut": [
+          {
+            "research_rank": 2,
+            "title": "Google launches Antigravity robotics workbench for setup, simulation and control",
+            "reason": "Google's workbench is a tooling release whose vendor demonstrations carry less weight for industrial budgets than this week's acquisitions and customer operating evidence."
+          },
+          {
+            "research_rank": 6,
+            "title": "ScaleVLA tests frontier-sized model features for low-data robot learning",
+            "reason": "The research offers an interesting learning-versus-compute trade-off, but limited trials and unknown economics leave it less consequential than the selected commercial developments."
+          },
+          {
+            "research_rank": 7,
+            "title": "RobotEra reports parcel-handling robots at 11 China Post hubs",
+            "reason": "The claimed China Post footprint is notable, but the audit's evidence concerns and lack of customer confirmation make it a weaker logistics deployment story than Mujin's documented installation."
+          }
+        ]
+      }
+    },
+    "link_check_summary": {
+      "reachable": 20,
+      "blocked": 4,
+      "dead": 0,
+      "error": 0,
+      "unreachable": 0,
+      "non_canonical": 0
+    }
+  },
+  "lessons": {
+    "checked": 0,
+    "pass": 0,
+    "fail": 0,
+    "not_applicable": 0,
+    "not_checked": 0,
+    "results": [],
+    "parse_ok": true
+  },
+  "covered_story_ranks": [
+    2,
+    1,
+    3,
+    6,
+    5,
+    7,
+    4
+  ],
+  "ai_disclosure_after_segment": 3
+}

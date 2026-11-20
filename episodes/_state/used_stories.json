@@ -269,6 +269,48 @@
       "url": "https://runway.com/news/company-news/praxis-1-is-now-available",
       "episode": 4,
       "week": "2026-11-13"
+    },
+    {
+      "title": "Rockwell agrees to acquire AGILOX and expand autonomous material handling",
+      "url": "https://www.rockwellautomation.com/en-nz/company/news/press-releases/Rockwell-Automation-Signs-Definitive-Agreement-to-Acquire-AGILOX.html",
+      "episode": 5,
+      "week": "2026-11-20"
+    },
+    {
+      "title": "GlobalFoundries expands Spot inspections and schedules Atlas testing",
+      "url": "https://gf.com/news-and-events/news/boston-dynamics-and-globalfoundries-expand-robotics-collaboration/",
+      "episode": 5,
+      "week": "2026-11-20"
+    },
+    {
+      "title": "WITRON acquires SOLWR Robotics to add mobile case picking",
+      "url": "https://witron.de/en/news/solwr-robotics-as-joins-the-witron-group",
+      "episode": 5,
+      "week": "2026-11-20"
+    },
+    {
+      "title": "China publishes five humanoid standards covering capability, components and training",
+      "url": "https://www.miit.gov.cn/jgsj/kjs/wjfb/art/2026/art_1ecfcc7030e949c79254b6fafa01f0fa.html",
+      "episode": 5,
+      "week": "2026-11-20"
+    },
+    {
+      "title": "Genesis AI raises $500 million at a $3.5 billion valuation",
+      "url": "https://www.prnewswire.com/news-releases/genesis-ai-raises-500m-series-a-at-3-5b-valuation-to-master-human-level-dexterity-in-general-purpose-robots-and-deploy-at-scale-302941249.html",
+      "episode": 5,
+      "week": "2026-11-20"
+    },
+    {
+      "title": "Mujin discloses six-robot picking installation at Green Logistics",
+      "url": "https://www.mujin.co.jp/news/11657/",
+      "episode": 5,
+      "week": "2026-11-20"
+    },
+    {
+      "title": "Novares publishes task-level results from Spanish humanoid factory trial",
+      "url": "https://www.novaresteam.com/poc-conducted-at-novares-sesena-plant-delivers-first-results/",
+      "episode": 5,
+      "week": "2026-11-20"
     }
   ]
 }
