@@ -1,0 +1,593 @@
+{
+  "model": "gpt-realtime-2.1-mini",
+  "voiced": 36,
+  "ok": 36,
+  "accepted_with_warning": 0,
+  "failed_or_drifted": 0,
+  "accept_match": 0.92,
+  "floor_match": 0.8,
+  "seconds_taken": 44.5,
+  "lines": [
+    {
+      "id": 1,
+      "speaker": "host",
+      "voice": "marin",
+      "file": "001-host.mp3",
+      "takes": [
+        {
+          "attempt": 1,
+          "match": 1.0,
+          "transcript": "Two robots at GlobalFoundries have completed more than 90,000 inspections. This week, automation's growing ambitions meet the reality of getting specific jobs done."
+        }
+      ],
+      "match": 1.0,
+      "result": "ok",
+      "seconds": 9.6
+    },
+    {
+      "id": 2,
+      "speaker": "host",
+      "voice": "marin",
+      "file": "002-host.mp3",
+      "takes": [
+        {
+          "attempt": 1,
+          "match": 1.0,
+          "transcript": "Welcome to Industrial AI Weekly. I'm Sarah. Daniel, there's plenty to unpack."
+        }
+      ],
+      "match": 1.0,
+      "result": "ok",
+      "seconds": 6.1
+    },
+    {
+      "id": 3,
+      "speaker": "expert",
+      "voice": "cedar",
+      "file": "003-expert.mp3",
+      "takes": [
+        {
+          "attempt": 1,
+          "match": 1.0,
+          "transcript": "Hi, everyone. I'm Daniel. The operating details tell this week's strongest story."
+        }
+      ],
+      "match": 1.0,
+      "result": "ok",
+      "seconds": 5.0
+    },
+    {
+      "id": 4,
+      "speaker": "host",
+      "voice": "marin",
+      "file": "004-host.mp3",
+      "takes": [
+        {
+          "attempt": 1,
+          "match": 1.0,
+          "transcript": "Before we start, a quick note: to spare you our German accents, the voices you're hearing are AI-generated."
+        }
+      ],
+      "match": 1.0,
+      "result": "ok",
+      "seconds": 5.8
+    },
+    {
+      "id": 5,
+      "speaker": "expert",
+      "voice": "cedar",
+      "file": "005-expert.mp3",
+      "takes": [
+        {
+          "attempt": 1,
+          "match": 1.0,
+          "transcript": "Let's go!"
+        }
+      ],
+      "match": 1.0,
+      "result": "ok",
+      "seconds": 1.0
+    },
+    {
+      "id": 6,
+      "speaker": "host",
+      "voice": "marin",
+      "file": "006-host.mp3",
+      "takes": [
+        {
+          "attempt": 1,
+          "match": 1.0,
+          "transcript": "GlobalFoundries is expanding robot inspections across four locations. What's already working?"
+        }
+      ],
+      "match": 1.0,
+      "result": "ok",
+      "seconds": 5.85
+    },
+    {
+      "id": 7,
+      "speaker": "expert",
+      "voice": "cedar",
+      "file": "007-expert.mp3",
+      "takes": [
+        {
+          "attempt": 1,
+          "match": 1.0,
+          "transcript": "In Singapore, two Spot robots have completed those inspections since April. GlobalFoundries itself reports 99 percent mission success. It's now expanding its inspection programme with Boston Dynamics, while scheduling onsite tests of the humanoid Atlas for early 2027."
+        }
+      ],
+      "match": 1.0,
+      "result": "ok",
+      "seconds": 16.85
+    },
+    {
+      "id": 8,
+      "speaker": "host",
+      "voice": "marin",
+      "file": "008-host.mp3",
+      "takes": [
+        {
+          "attempt": 1,
+          "match": 1.0,
+          "transcript": "Does mission success mean they catch 99 percent of defects?"
+        }
+      ],
+      "match": 1.0,
+      "result": "ok",
+      "seconds": 3.35
+    },
+    {
+      "id": 9,
+      "speaker": "expert",
+      "voice": "cedar",
+      "file": "009-expert.mp3",
+      "takes": [
+        {
+          "attempt": 1,
+          "match": 1.0,
+          "transcript": "No. That's a customer-reported operating result; it doesn't establish defect-detection accuracy. The companies also report transferring 875 routine inspection tasks in two weeks using updated equipment and software. That's useful evidence that inspection routines can be reused."
+        }
+      ],
+      "match": 1.0,
+      "result": "ok",
+      "seconds": 16.95
+    },
+    {
+      "id": 10,
+      "speaker": "host",
+      "voice": "marin",
+      "file": "010-host.mp3",
+      "takes": [
+        {
+          "attempt": 1,
+          "match": 1.0,
+          "transcript": "So an established inspection programme is expanding, and humanoid evaluation follows separately. For factory leaders, mature applications and exploratory trials can run on different schedules. That scaling question also runs through Rockwell's acquisition agreement."
+        }
+      ],
+      "match": 1.0,
+      "result": "ok",
+      "seconds": 14.35
+    },
+    {
+      "id": 11,
+      "speaker": "expert",
+      "voice": "cedar",
+      "file": "011-expert.mp3",
+      "takes": [
+        {
+          "attempt": 1,
+          "match": 1.0,
+          "transcript": "Rockwell Automation has agreed to acquire AGILOX, adding autonomous forklifts alongside its OTTO flatbed robots. AGILOX reports more than 2,500 robots deployed historically. The deal also strengthens Rockwell's European reach."
+        }
+      ],
+      "match": 1.0,
+      "result": "ok",
+      "seconds": 15.2
+    },
+    {
+      "id": 12,
+      "speaker": "host",
+      "voice": "marin",
+      "file": "012-host.mp3",
+      "takes": [
+        {
+          "attempt": 1,
+          "match": 1.0,
+          "transcript": "That covers more ways to move material around a factory. Does buying both families make them one system?"
+        }
+      ],
+      "match": 1.0,
+      "result": "ok",
+      "seconds": 6.3
+    },
+    {
+      "id": 13,
+      "speaker": "expert",
+      "voice": "cedar",
+      "file": "013-expert.mp3",
+      "takes": [
+        {
+          "attempt": 1,
+          "match": 1.0,
+          "transcript": "The buyer and seller confirm the agreement, but shared fleet management is still an integration question. Rockwell expects closing in its fiscal second quarter of 2027, subject to regulatory approval. The immediate change is a broader portfolio for factory logistics."
+        }
+      ],
+      "match": 1.0,
+      "result": "ok",
+      "seconds": 14.55
+    },
+    {
+      "id": 14,
+      "speaker": "host",
+      "voice": "marin",
+      "file": "014-host.mp3",
+      "takes": [
+        {
+          "attempt": 1,
+          "match": 1.0,
+          "transcript": "Rockwell's buying forklift capability and distribution reach. That could concentrate more material-handling choices within one major supplier. WITRON's acquisition brings the same portfolio logic into grocery warehouses."
+        }
+      ],
+      "match": 1.0,
+      "result": "ok",
+      "seconds": 13.4
+    },
+    {
+      "id": 15,
+      "speaker": "expert",
+      "voice": "cedar",
+      "file": "015-expert.mp3",
+      "takes": [
+        {
+          "attempt": 1,
+          "match": 0.857,
+          "transcript": "VEE-tron has acquired Norway's SOL-ver roh-BOT-iks, adding mobile case picking and empty-pallet sorting. Its separate software business is excluded. For an established warehouse integrator, this adds another route into existing distribution centres."
+        },
+        {
+          "attempt": 2,
+          "match": 1.0,
+          "transcript": "WITRON has acquired Norway's SOLWR Robotics, adding mobile case picking and empty-pallet sorting. Its separate software business is excluded. For an established warehouse integrator, this adds another route into existing distribution centres."
+        }
+      ],
+      "match": 1.0,
+      "result": "ok",
+      "seconds": 15.2
+    },
+    {
+      "id": 16,
+      "speaker": "host",
+      "voice": "marin",
+      "file": "016-host.mp3",
+      "takes": [
+        {
+          "attempt": 1,
+          "match": 1.0,
+          "transcript": "Existing buildings matter here. What makes this relevant to an operator who can't rebuild the warehouse?"
+        }
+      ],
+      "match": 1.0,
+      "result": "ok",
+      "seconds": 5.65
+    },
+    {
+      "id": 17,
+      "speaker": "expert",
+      "voice": "cedar",
+      "file": "017-expert.mp3",
+      "takes": [
+        {
+          "attempt": 1,
+          "match": 1.0,
+          "transcript": "The GRAB robot handles mixed cases weighing up to 30 kilograms and can work with existing warehouse-management systems. The acquisition is confirmed, although installation simplicity across different sites hasn't been independently quantified. Existing customer contracts and support arrangements are set to continue."
+        }
+      ],
+      "match": 1.0,
+      "result": "ok",
+      "seconds": 15.5
+    },
+    {
+      "id": 18,
+      "speaker": "host",
+      "voice": "marin",
+      "file": "018-host.mp3",
+      "takes": [
+        {
+          "attempt": 1,
+          "match": 1.0,
+          "transcript": "WITRON now has mobile picking alongside its larger automation projects. That broadens the upgrade paths for warehouses staying in their current buildings. Mujin's Green Logistics installation shows another approach to working within limited space."
+        }
+      ],
+      "match": 1.0,
+      "result": "ok",
+      "seconds": 13.95
+    },
+    {
+      "id": 19,
+      "speaker": "expert",
+      "voice": "cedar",
+      "file": "019-expert.mp3",
+      "takes": [
+        {
+          "attempt": 1,
+          "match": 1.0,
+          "transcript": "Mujin has disclosed six robot cells connected directly to automated storage at Green Logistics. They pick mixed cases and build outbound pallets. Cameras on the robot arms identify each case, avoiding a separate large camera frame."
+        }
+      ],
+      "match": 1.0,
+      "result": "ok",
+      "seconds": 13.65
+    },
+    {
+      "id": 20,
+      "speaker": "host",
+      "voice": "marin",
+      "file": "020-host.mp3",
+      "takes": [
+        {
+          "attempt": 1,
+          "match": 1.0,
+          "transcript": "What's the useful operating number for the whole warehouse?"
+        }
+      ],
+      "match": 1.0,
+      "result": "ok",
+      "seconds": 3.0
+    },
+    {
+      "id": 21,
+      "speaker": "expert",
+      "voice": "cedar",
+      "file": "021-expert.mp3",
+      "takes": [
+        {
+          "attempt": 1,
+          "match": 1.0,
+          "transcript": "Trade publication LNEWS reports about 2,500 cases an hour across the system, with roughly a third lower staffing requirements. Those figures accompany a supplier-described deployment and haven't been independently audited. Whole-system throughput is the useful measure when storage and picking have to work together."
+        }
+      ],
+      "match": 1.0,
+      "result": "ok",
+      "seconds": 20.4
+    },
+    {
+      "id": 22,
+      "speaker": "host",
+      "voice": "marin",
+      "file": "022-host.mp3",
+      "takes": [
+        {
+          "attempt": 1,
+          "match": 1.0,
+          "transcript": "Six connected cells are automating the handoff from storage to outbound pallets. The workforce implication sits in that connected workflow. Genesis AI is pursuing more flexible handling, with a much larger capital commitment behind it."
+        }
+      ],
+      "match": 1.0,
+      "result": "ok",
+      "seconds": 14.35
+    },
+    {
+      "id": 23,
+      "speaker": "expert",
+      "voice": "cedar",
+      "file": "023-expert.mp3",
+      "takes": [
+        {
+          "attempt": 1,
+          "match": 1.0,
+          "transcript": "Genesis AI announced a 500-million-dollar funding round at a three-and-a-half-billion-dollar valuation. It plans to expand data collection, training, hiring and robot deployment, initially targeting manufacturing, logistics and laboratories."
+        }
+      ],
+      "match": 1.0,
+      "result": "ok",
+      "seconds": 14.0
+    },
+    {
+      "id": 24,
+      "speaker": "host",
+      "voice": "marin",
+      "file": "024-host.mp3",
+      "takes": [
+        {
+          "attempt": 1,
+          "match": 1.0,
+          "transcript": "Half a billion dollars. What industrial proposition is that funding?"
+        }
+      ],
+      "match": 1.0,
+      "result": "ok",
+      "seconds": 5.3
+    },
+    {
+      "id": 25,
+      "speaker": "expert",
+      "voice": "cedar",
+      "file": "025-expert.mp3",
+      "takes": [
+        {
+          "attempt": 1,
+          "match": 1.0,
+          "transcript": "An integrated business combining robot hardware, learning software and simulated practice. The aim is to handle more variable work, including assembly and packing. The financing is concrete; dependable production performance is still the central test."
+        }
+      ],
+      "match": 1.0,
+      "result": "ok",
+      "seconds": 15.05
+    },
+    {
+      "id": 26,
+      "speaker": "host",
+      "voice": "marin",
+      "file": "026-host.mp3",
+      "takes": [
+        {
+          "attempt": 1,
+          "match": 1.0,
+          "transcript": "So the new development is the funding itself. It gives an integrated robotics contender substantially more resources to industrialise its technology. Novares offers a closer look at how flexible handling performs inside a factory."
+        }
+      ],
+      "match": 1.0,
+      "result": "ok",
+      "seconds": 13.5
+    },
+    {
+      "id": 27,
+      "speaker": "expert",
+      "voice": "cedar",
+      "file": "027-expert.mp3",
+      "takes": [
+        {
+          "attempt": 1,
+          "match": 1.0,
+          "transcript": "Automotive supplier Novares has published results from a humanoid trial at its Spanish plant. It reports 99.5 percent successful part handling and 95 percent successful box handling. The robot completed 200 autonomous cycles over one hour."
+        }
+      ],
+      "match": 1.0,
+      "result": "ok",
+      "seconds": 15.05
+    },
+    {
+      "id": 28,
+      "speaker": "host",
+      "voice": "marin",
+      "file": "028-host.mp3",
+      "takes": [
+        {
+          "attempt": 1,
+          "match": 1.0,
+          "transcript": "Boxes performed worse than parts. What does that tell a production leader?"
+        }
+      ],
+      "match": 1.0,
+      "result": "ok",
+      "seconds": 4.5
+    },
+    {
+      "id": 29,
+      "speaker": "expert",
+      "voice": "cedar",
+      "file": "029-expert.mp3",
+      "takes": [
+        {
+          "attempt": 1,
+          "match": 1.0,
+          "transcript": "Evaluate the actual handling job. Novares also says the first task was learned in 11 minutes, which makes teaching flexibility interesting. These are customer-reported factory-trial results; the hour-long run doesn't establish full-shift reliability."
+        }
+      ],
+      "match": 1.0,
+      "result": "ok",
+      "seconds": 15.45
+    },
+    {
+      "id": 30,
+      "speaker": "host",
+      "voice": "marin",
+      "file": "030-host.mp3",
+      "takes": [
+        {
+          "attempt": 1,
+          "match": 1.0,
+          "transcript": "Novares has moved into measured factory-site testing, with different results by task. Acceptance criteria need to follow the parts and containers a line actually uses. China's new humanoid standards address the broader challenge of comparing capabilities."
+        }
+      ],
+      "match": 1.0,
+      "result": "ok",
+      "seconds": 15.45
+    },
+    {
+      "id": 31,
+      "speaker": "expert",
+      "voice": "cedar",
+      "file": "031-expert.mp3",
+      "takes": [
+        {
+          "attempt": 1,
+          "match": 1.0,
+          "transcript": "China's industry ministry published five humanoid-related standards this week, effective on publication. They cover training facilities, training-data management, intelligence classification, powered joints and dexterous hands."
+        }
+      ],
+      "match": 1.0,
+      "result": "ok",
+      "seconds": 12.8
+    },
+    {
+      "id": 32,
+      "speaker": "host",
+      "voice": "marin",
+      "file": "032-host.mp3",
+      "takes": [
+        {
+          "attempt": 1,
+          "match": 1.0,
+          "transcript": "How does that reach a manufacturer's purchasing process?"
+        }
+      ],
+      "match": 1.0,
+      "result": "ok",
+      "seconds": 3.6
+    },
+    {
+      "id": 33,
+      "speaker": "expert",
+      "voice": "cedar",
+      "file": "033-expert.mp3",
+      "takes": [
+        {
+          "attempt": 1,
+          "match": 1.0,
+          "transcript": "Common tests could make component specifications easier to compare. The hand standard covers sensing, grasping, manipulation and reliability; the joint standard includes performance and safety. Official publication establishes their scope, though it doesn't certify any particular robot for work beside people."
+        }
+      ],
+      "match": 1.0,
+      "result": "ok",
+      "seconds": 18.6
+    },
+    {
+      "id": 34,
+      "speaker": "host",
+      "voice": "marin",
+      "file": "034-host.mp3",
+      "takes": [
+        {
+          "attempt": 1,
+          "match": 1.0,
+          "transcript": "Five standards now give suppliers and buyers a shared evaluation framework. Consistent adoption could reduce bespoke qualification work for manufacturers considering Chinese systems. That brings us back to the gap between broader ambition and repeatable operations."
+        }
+      ],
+      "match": 1.0,
+      "result": "ok",
+      "seconds": 15.65
+    },
+    {
+      "id": 35,
+      "speaker": "expert",
+      "voice": "cedar",
+      "file": "035-expert.mp3",
+      "takes": [
+        {
+          "attempt": 1,
+          "match": 1.0,
+          "transcript": "Supplier portfolios and funding are expanding, while the strongest operating evidence remains tied to specific tasks. Inspection, case picking and humanoid handling each have their own readiness timetable. Watch whether Novares extends its one-hour trial into full-shift operation against production acceptance criteria."
+        }
+      ],
+      "match": 1.0,
+      "result": "ok",
+      "seconds": 18.45
+    },
+    {
+      "id": 36,
+      "speaker": "host",
+      "voice": "marin",
+      "file": "036-host.mp3",
+      "takes": [
+        {
+          "attempt": 1,
+          "match": 1.0,
+          "transcript": "Thanks for listening to Industrial AI Weekly. See you next Friday."
+        }
+      ],
+      "match": 1.0,
+      "result": "ok",
+      "seconds": 4.15
+    }
+  ]
+}
