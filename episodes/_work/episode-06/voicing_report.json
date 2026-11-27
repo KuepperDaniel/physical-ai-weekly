@@ -1,0 +1,396 @@
+{
+  "model": "gpt-realtime-2.1-mini",
+  "voiced": 24,
+  "ok": 24,
+  "accepted_with_warning": 0,
+  "failed_or_drifted": 0,
+  "accept_match": 0.92,
+  "floor_match": 0.8,
+  "seconds_taken": 28.2,
+  "lines": [
+    {
+      "id": 1,
+      "speaker": "host",
+      "voice": "marin",
+      "file": "001-host.mp3",
+      "takes": [
+        {
+          "attempt": 1,
+          "match": 1.0,
+          "transcript": "Symbotic has posted its first annual profit: $133 million. This week, we're looking at how automation milestones translate into dependable industrial operations."
+        }
+      ],
+      "match": 1.0,
+      "result": "ok",
+      "seconds": 11.05
+    },
+    {
+      "id": 2,
+      "speaker": "host",
+      "voice": "marin",
+      "file": "002-host.mp3",
+      "takes": [
+        {
+          "attempt": 1,
+          "match": 1.0,
+          "transcript": "Welcome to Industrial AI Weekly. I'm Sarah. Daniel, there's real commercial progress to unpack."
+        }
+      ],
+      "match": 1.0,
+      "result": "ok",
+      "seconds": 6.3
+    },
+    {
+      "id": 3,
+      "speaker": "expert",
+      "voice": "cedar",
+      "file": "003-expert.mp3",
+      "takes": [
+        {
+          "attempt": 1,
+          "match": 1.0,
+          "transcript": "Hello, everyone. I'm Daniel. And the milestones deserve a close look."
+        }
+      ],
+      "match": 1.0,
+      "result": "ok",
+      "seconds": 3.95
+    },
+    {
+      "id": 4,
+      "speaker": "host",
+      "voice": "marin",
+      "file": "004-host.mp3",
+      "takes": [
+        {
+          "attempt": 1,
+          "match": 1.0,
+          "transcript": "Before we start, a quick note: to spare you our German accents, the voices you're hearing are AI-generated."
+        }
+      ],
+      "match": 1.0,
+      "result": "ok",
+      "seconds": 7.35
+    },
+    {
+      "id": 5,
+      "speaker": "expert",
+      "voice": "cedar",
+      "file": "005-expert.mp3",
+      "takes": [
+        {
+          "attempt": 1,
+          "match": 1.0,
+          "transcript": "Let's go!"
+        }
+      ],
+      "match": 1.0,
+      "result": "ok",
+      "seconds": 0.95
+    },
+    {
+      "id": 6,
+      "speaker": "host",
+      "voice": "marin",
+      "file": "006-host.mp3",
+      "takes": [
+        {
+          "attempt": 1,
+          "match": 1.0,
+          "transcript": "Symbotic's profitable year also brought disclosure of a regulatory investigation. What's changed?"
+        }
+      ],
+      "match": 1.0,
+      "result": "ok",
+      "seconds": 5.85
+    },
+    {
+      "id": 7,
+      "speaker": "expert",
+      "voice": "cedar",
+      "file": "007-expert.mp3",
+      "takes": [
+        {
+          "attempt": 1,
+          "match": 1.0,
+          "transcript": "Annual revenue reached $2.8 billion, up 25%, alongside that $133 million net profit. Its operational warehouse systems under support contracts rose from 48 to 59. That's a scaled automation supplier generating an annual profit while expanding its operating base."
+        }
+      ],
+      "match": 1.0,
+      "result": "ok",
+      "seconds": 19.0
+    },
+    {
+      "id": 8,
+      "speaker": "host",
+      "voice": "marin",
+      "file": "008-host.mp3",
+      "takes": [
+        {
+          "attempt": 1,
+          "match": 1.0,
+          "transcript": "And the investigation concerns when those systems actually become operational?"
+        }
+      ],
+      "match": 1.0,
+      "result": "ok",
+      "seconds": 4.65
+    },
+    {
+      "id": 9,
+      "speaker": "expert",
+      "voice": "cedar",
+      "file": "009-expert.mp3",
+      "takes": [
+        {
+          "attempt": 1,
+          "match": 1.0,
+          "transcript": "It concerns deployment timelines and related historical public disclosures. Symbotic says it's cooperating with the Securities and Exchange Commission. The accounts are audited; the investigation is company-disclosed, with no finding of wrongdoing reported. Importantly, its 84 systems in deployment weren't 84 completed installations: operational status requires preliminary customer acceptance."
+        }
+      ],
+      "match": 1.0,
+      "result": "ok",
+      "seconds": 27.35
+    },
+    {
+      "id": 10,
+      "speaker": "host",
+      "voice": "marin",
+      "file": "010-host.mp3",
+      "takes": [
+        {
+          "attempt": 1,
+          "match": 1.0,
+          "transcript": "So there's a first annual profit and a larger accepted operating base. For warehouse leaders, supplier durability and installation execution now belong in the same conversation. That gap between delivery and operation also runs through XCMG's mining-truck announcement."
+        }
+      ],
+      "match": 1.0,
+      "result": "ok",
+      "seconds": 16.2
+    },
+    {
+      "id": 11,
+      "speaker": "expert",
+      "voice": "cedar",
+      "file": "011-expert.mp3",
+      "takes": [
+        {
+          "attempt": 1,
+          "match": 1.0,
+          "transcript": "XCMG announced the handover of 300 autonomous electric mining trucks to Huaneng Intelligent Mining. They're cabless, battery-powered haul trucks. The scale makes this a fleet-procurement story, with charging, battery handling and dispatch all part of the operating system."
+        }
+      ],
+      "match": 1.0,
+      "result": "ok",
+      "seconds": 16.35
+    },
+    {
+      "id": 12,
+      "speaker": "host",
+      "voice": "marin",
+      "file": "012-host.mp3",
+      "takes": [
+        {
+          "attempt": 1,
+          "match": 1.0,
+          "transcript": "Three hundred trucks sounds substantial. Can we say they're all hauling material?"
+        }
+      ],
+      "match": 1.0,
+      "result": "ok",
+      "seconds": 4.5
+    },
+    {
+      "id": 13,
+      "speaker": "expert",
+      "voice": "cedar",
+      "file": "013-expert.mp3",
+      "takes": [
+        {
+          "attempt": 1,
+          "match": 1.0,
+          "transcript": "The vendor reports a handover; there's no independent customer confirmation of how many are commissioned. XCMG also specifies battery exchanges taking under six minutes, which puts the supporting infrastructure squarely inside the fleet decision."
+        }
+      ],
+      "match": 1.0,
+      "result": "ok",
+      "seconds": 13.1
+    },
+    {
+      "id": 14,
+      "speaker": "host",
+      "voice": "marin",
+      "file": "014-host.mp3",
+      "takes": [
+        {
+          "attempt": 1,
+          "match": 1.0,
+          "transcript": "The milestone is a reported 300-truck handover. For mine operators, autonomous haulage procurement increasingly means choosing an equipment-and-infrastructure package. From fleet scale, let's move to one factory task: PIA's humanoid pilot at Siemens."
+        }
+      ],
+      "match": 1.0,
+      "result": "ok",
+      "seconds": 15.6
+    },
+    {
+      "id": 15,
+      "speaker": "expert",
+      "voice": "cedar",
+      "file": "015-expert.mp3",
+      "takes": [
+        {
+          "attempt": 1,
+          "match": 1.0,
+          "transcript": "PIA Automation disclosed a proof of concept at Siemens' Amberg factory. Its humanoid carries relay-production components to a feeder, then returns the empty container. The allocated cycle is six minutes, giving factory managers a concrete task and time allowance to evaluate."
+        }
+      ],
+      "match": 1.0,
+      "result": "ok",
+      "seconds": 16.35
+    },
+    {
+      "id": 16,
+      "speaker": "host",
+      "voice": "marin",
+      "file": "016-host.mp3",
+      "takes": [
+        {
+          "attempt": 1,
+          "match": 1.0,
+          "transcript": "Where does it fit into the production line today?"
+        }
+      ],
+      "match": 1.0,
+      "result": "ok",
+      "seconds": 2.35
+    },
+    {
+      "id": 17,
+      "speaker": "expert",
+      "voice": "cedar",
+      "file": "017-expert.mp3",
+      "takes": [
+        {
+          "attempt": 1,
+          "match": 1.0,
+          "transcript": "Direct connection to line-control signals is still pending; PIA targets readiness in the first half of 2027. Each robot is individually programmed, with vision helping it recognize objects. This is an integrator-reported pilot, without separate Siemens performance measurements."
+        }
+      ],
+      "match": 1.0,
+      "result": "ok",
+      "seconds": 17.35
+    },
+    {
+      "id": 18,
+      "speaker": "host",
+      "voice": "marin",
+      "file": "018-host.mp3",
+      "takes": [
+        {
+          "attempt": 1,
+          "match": 1.0,
+          "transcript": "We've now got a named material-feeding task and a six-minute allowance. The potential factory fit is where mobility matters more than handling speed. That programming effort leads to X Square's claim that parcel-sorting robots need much less task data."
+        }
+      ],
+      "match": 1.0,
+      "result": "ok",
+      "seconds": 16.35
+    },
+    {
+      "id": 19,
+      "speaker": "expert",
+      "voice": "cedar",
+      "file": "019-expert.mp3",
+      "takes": [
+        {
+          "attempt": 1,
+          "match": 1.0,
+          "transcript": "X Square says an unnamed logistics customer's sorting application needed about ten hours of task data. Its comparison without the pretrained model required more than a thousand hours. The idea is to give robots reusable handling skills, then adapt those skills to a particular warehouse."
+        }
+      ],
+      "match": 1.0,
+      "result": "ok",
+      "seconds": 18.15
+    },
+    {
+      "id": 20,
+      "speaker": "host",
+      "voice": "marin",
+      "file": "020-host.mp3",
+      "takes": [
+        {
+          "attempt": 1,
+          "match": 1.0,
+          "transcript": "Does that carry over when the warehouse changes?"
+        }
+      ],
+      "match": 1.0,
+      "result": "ok",
+      "seconds": 2.75
+    },
+    {
+      "id": 21,
+      "speaker": "expert",
+      "voice": "cedar",
+      "file": "021-expert.mp3",
+      "takes": [
+        {
+          "attempt": 1,
+          "match": 1.0,
+          "transcript": "In its tests, the adapted sorting system retained over 90% of its original speed and success rate after site changes. These are vendor demonstrations and measurements, without independent confirmation of production performance. Still, the claimed reduction targets repeated training work across facilities."
+        }
+      ],
+      "match": 1.0,
+      "result": "ok",
+      "seconds": 15.7
+    },
+    {
+      "id": 22,
+      "speaker": "host",
+      "voice": "marin",
+      "file": "022-host.mp3",
+      "takes": [
+        {
+          "attempt": 1,
+          "match": 1.0,
+          "transcript": "The new claim is sharply less task data, plus transfer between sites. If reproduced, that could shift integration work toward workflow design and exception handling. Across these stories, we're seeing several different measures of progress."
+        }
+      ],
+      "match": 1.0,
+      "result": "ok",
+      "seconds": 13.45
+    },
+    {
+      "id": 23,
+      "speaker": "expert",
+      "voice": "cedar",
+      "file": "023-expert.mp3",
+      "takes": [
+        {
+          "attempt": 1,
+          "match": 1.0,
+          "transcript": "Profit shows commercial maturity; handovers, factory pilots, and training results show different stages of operating progress. Watch for a customer-issued count of XCMG trucks actually commissioned: that'll connect the week's biggest fleet announcement to mine operations."
+        }
+      ],
+      "match": 1.0,
+      "result": "ok",
+      "seconds": 14.65
+    },
+    {
+      "id": 24,
+      "speaker": "host",
+      "voice": "marin",
+      "file": "024-host.mp3",
+      "takes": [
+        {
+          "attempt": 1,
+          "match": 1.0,
+          "transcript": "Thanks for listening to Industrial AI Weekly. See you next Friday."
+        }
+      ],
+      "match": 1.0,
+      "result": "ok",
+      "seconds": 4.35
+    }
+  ]
+}
