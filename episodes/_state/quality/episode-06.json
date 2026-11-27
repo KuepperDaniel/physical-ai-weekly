@@ -1,0 +1,122 @@
+{
+  "episode_number": 6,
+  "title": "Profit, Fleets and the Factory Test",
+  "generated_at": "2026-11-27T08:45:34.521+01:00",
+  "research_diagnostics": {
+    "scan_calls": 3,
+    "scan_calls_parsed": 3,
+    "scan_searches": 43,
+    "raw_candidates": 36,
+    "longlist_count": 33,
+    "lanes_searched": [
+      "Humanoid and general-purpose robots doing real work in factories or warehouses",
+      "Industrial robot arms, collaborative robots and automation vendors",
+      "Warehouse, fulfilment and logistics automation",
+      "Mining, construction, ports, agriculture and energy automation",
+      "1. AI models and software for robots aimed at industrial tasks",
+      "2. Deployments and rollouts announced by companies that use the technology",
+      "3. Funding rounds, acquisitions, partnerships and joint ventures",
+      "4. Robot hardware, components and supply chain",
+      "Safety standards, certification, regulation and government programmes",
+      "China, Japan and South Korea",
+      "Europe",
+      "Research papers and open-source releases with near-term industrial relevance"
+    ],
+    "scan_parse_ok": true,
+    "deepen_searches": 24,
+    "deepen_status": "completed",
+    "text_fields_with_links_stripped": 0,
+    "final_story_count": 8
+  },
+  "audit": {
+    "status": "ok",
+    "enforcement": {
+      "link_checks_unavailable": false,
+      "dead_links_removed": [],
+      "stories_dropped": [],
+      "confidence_capped": [],
+      "story_selection": {
+        "status": "ok",
+        "max_stories": 7,
+        "considered": 8,
+        "kept_count": 4,
+        "kept": [
+          {
+            "rank": 1,
+            "research_rank": 3,
+            "title": "Symbotic reports first annual profit and discloses SEC deployment-timeline investigation",
+            "story_of_the_week": true,
+            "reason": "First annual profitability and a disclosed SEC investigation into deployment timelines together materially change how warehouse buyers should assess a major automation supplier."
+          },
+          {
+            "rank": 2,
+            "research_rank": 1,
+            "title": "XCMG announces handover of 300 autonomous electric mining trucks to Huaneng",
+            "story_of_the_week": false,
+            "reason": "XCMG's announced 300-truck handover makes autonomous electric haulage a significant procurement story, provided we distinguish delivery claims from verified operating fleets."
+          },
+          {
+            "rank": 3,
+            "research_rank": 7,
+            "title": "PIA discloses six-minute humanoid material-feeding cycle at Siemens Amberg",
+            "story_of_the_week": false,
+            "reason": "The Siemens factory proof of concept offers a concrete humanoid evaluation case with a task cycle and clear integration limits rather than another general capability claim."
+          },
+          {
+            "rank": 4,
+            "research_rank": 2,
+            "title": "X Square reports sharply lower parcel-sorting training requirements with WALL-OSS-1.0",
+            "story_of_the_week": false,
+            "reason": "The reported reduction in parcel-sorting training data could materially change warehouse integration costs, though the figures remain vendor claims without disclosed production performance."
+          }
+        ],
+        "cut": [
+          {
+            "research_rank": 4,
+            "title": "Embo launches with $110 million to develop world-model robot intelligence",
+            "reason": "The substantial financing does not yet offer industrial buyers a product, customer result or supplier decision, making it less consequential than this week's operating-company stories."
+          },
+          {
+            "research_rank": 5,
+            "title": "Universal Robots moves Inbolt vision guidance onto its Gen 7 controller",
+            "reason": "Removing a separate vision computer is an incremental integration improvement, with availability still pending and no measured customer savings to elevate it."
+          },
+          {
+            "research_rank": 6,
+            "title": "NIOSH seeks evidence on workplace humanoid safety without proposing new requirements",
+            "reason": "The consultation is worth tracking but changes no safety requirements or deployment permissions, so it loses out to concrete commercial developments."
+          },
+          {
+            "research_rank": 8,
+            "title": "Einsia releases 10,807 robot-training environments with important benchmark caveats",
+            "reason": "The simulation release is primarily a research-tooling story, with benchmark caveats and no demonstrated industrial economics to justify space in this episode."
+          }
+        ]
+      }
+    },
+    "link_check_summary": {
+      "reachable": 14,
+      "blocked": 1,
+      "dead": 0,
+      "error": 0,
+      "unreachable": 0,
+      "non_canonical": 0
+    }
+  },
+  "lessons": {
+    "checked": 0,
+    "pass": 0,
+    "fail": 0,
+    "not_applicable": 0,
+    "not_checked": 0,
+    "results": [],
+    "parse_ok": true
+  },
+  "covered_story_ranks": [
+    1,
+    2,
+    3,
+    4
+  ],
+  "ai_disclosure_after_segment": 3
+}
