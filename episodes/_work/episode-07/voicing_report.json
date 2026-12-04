@@ -1,0 +1,460 @@
+{
+  "model": "gpt-realtime-2.1-mini",
+  "voiced": 28,
+  "ok": 28,
+  "accepted_with_warning": 0,
+  "failed_or_drifted": 0,
+  "accept_match": 0.92,
+  "floor_match": 0.8,
+  "seconds_taken": 32.2,
+  "lines": [
+    {
+      "id": 1,
+      "speaker": "host",
+      "voice": "marin",
+      "file": "001-host.mp3",
+      "takes": [
+        {
+          "attempt": 1,
+          "match": 1.0,
+          "transcript": "Hyundai's new factory can build up to two hundred thousand vehicles a year. This week, we're looking at what makes robots part of a dependable industrial operation."
+        }
+      ],
+      "match": 1.0,
+      "result": "ok",
+      "seconds": 9.4
+    },
+    {
+      "id": 2,
+      "speaker": "host",
+      "voice": "marin",
+      "file": "002-host.mp3",
+      "takes": [
+        {
+          "attempt": 1,
+          "match": 1.0,
+          "transcript": "Welcome to Industrial AI Weekly. I'm Sarah, and joining me is Daniel."
+        }
+      ],
+      "match": 1.0,
+      "result": "ok",
+      "seconds": 4.15
+    },
+    {
+      "id": 3,
+      "speaker": "expert",
+      "voice": "cedar",
+      "file": "003-expert.mp3",
+      "takes": [
+        {
+          "attempt": 1,
+          "match": 1.0,
+          "transcript": "Hi everyone, I'm Daniel. Good to be with you."
+        }
+      ],
+      "match": 1.0,
+      "result": "ok",
+      "seconds": 2.7
+    },
+    {
+      "id": 4,
+      "speaker": "host",
+      "voice": "marin",
+      "file": "004-host.mp3",
+      "takes": [
+        {
+          "attempt": 1,
+          "match": 1.0,
+          "transcript": "Before we start, a quick note: to spare you our German accents, the voices you're hearing are AI-generated."
+        }
+      ],
+      "match": 1.0,
+      "result": "ok",
+      "seconds": 7.75
+    },
+    {
+      "id": 5,
+      "speaker": "expert",
+      "voice": "cedar",
+      "file": "005-expert.mp3",
+      "takes": [
+        {
+          "attempt": 1,
+          "match": 1.0,
+          "transcript": "Let's go!"
+        }
+      ],
+      "match": 1.0,
+      "result": "ok",
+      "seconds": 1.15
+    },
+    {
+      "id": 6,
+      "speaker": "host",
+      "voice": "marin",
+      "file": "006-host.mp3",
+      "takes": [
+        {
+          "attempt": 1,
+          "match": 1.0,
+          "transcript": "Hyundai's Ulsan factory is already producing. What's actually running there?"
+        }
+      ],
+      "match": 1.0,
+      "result": "ok",
+      "seconds": 4.9
+    },
+    {
+      "id": 7,
+      "speaker": "expert",
+      "voice": "cedar",
+      "file": "007-expert.mp3",
+      "takes": [
+        {
+          "attempt": 1,
+          "match": 1.0,
+          "transcript": "Production began in October; Hyundai marked completion this week. Twelve collaborative robots help join the body, drive system and battery. Automated vehicles move parts, and AI inspection works alongside automated defect correction. The two-point-six-trillion-won investment covers the whole factory."
+        }
+      ],
+      "match": 1.0,
+      "result": "ok",
+      "seconds": 17.4
+    },
+    {
+      "id": 8,
+      "speaker": "host",
+      "voice": "marin",
+      "file": "008-host.mp3",
+      "takes": [
+        {
+          "attempt": 1,
+          "match": 1.0,
+          "transcript": "So the business story's how those pieces work together. How strong is the operating evidence?"
+        }
+      ],
+      "match": 1.0,
+      "result": "ok",
+      "seconds": 6.0
+    },
+    {
+      "id": 9,
+      "speaker": "expert",
+      "voice": "cedar",
+      "file": "009-expert.mp3",
+      "takes": [
+        {
+          "attempt": 1,
+          "match": 1.0,
+          "transcript": "Hyundai confirms the equipment's in production, although productivity gains haven't been quantified. And two hundred thousand vehicles is annual capacity, not actual output. What's new is an operating example of inspection, material movement and assembly connected across a major factory. Hyundai intends to transfer the technology across its global network, giving this site's experience wider significance."
+        }
+      ],
+      "match": 1.0,
+      "result": "ok",
+      "seconds": 24.2
+    },
+    {
+      "id": 10,
+      "speaker": "host",
+      "voice": "marin",
+      "file": "010-host.mp3",
+      "takes": [
+        {
+          "attempt": 1,
+          "match": 1.0,
+          "transcript": "That makes access to the underlying technology important. China has just changed the export rules for certain robots and their software."
+        }
+      ],
+      "match": 1.0,
+      "result": "ok",
+      "seconds": 7.6
+    },
+    {
+      "id": 11,
+      "speaker": "expert",
+      "voice": "cedar",
+      "file": "011-expert.mp3",
+      "takes": [
+        {
+          "attempt": 1,
+          "match": 0.959,
+          "transcript": "From December twentyninth, specified legged robots, joints, dedicated software and related technology will need export licences. China's announcement makes this a licensing requirement, not a blanket ban. Its commerce ministry says compliant applications will be approved."
+        }
+      ],
+      "match": 0.959,
+      "result": "ok",
+      "seconds": 18.4
+    },
+    {
+      "id": 12,
+      "speaker": "host",
+      "voice": "marin",
+      "file": "012-host.mp3",
+      "takes": [
+        {
+          "attempt": 1,
+          "match": 1.0,
+          "transcript": "If a robot's hardware is exempt, can a factory buyer assume its software is clear too?"
+        }
+      ],
+      "match": 1.0,
+      "result": "ok",
+      "seconds": 4.75
+    },
+    {
+      "id": 13,
+      "speaker": "expert",
+      "voice": "cedar",
+      "file": "013-expert.mp3",
+      "takes": [
+        {
+          "attempt": 1,
+          "match": 1.0,
+          "transcript": "They can't. Software has separately defined coverage, including specially designed simulation and training systems. An inspection operator or integrator needs to classify individual items. The regulator's documents establish the rules; their effect on delivery schedules depends on implementation."
+        }
+      ],
+      "match": 1.0,
+      "result": "ok",
+      "seconds": 17.5
+    },
+    {
+      "id": 14,
+      "speaker": "host",
+      "voice": "marin",
+      "file": "014-host.mp3",
+      "takes": [
+        {
+          "attempt": 1,
+          "match": 1.0,
+          "transcript": "So export permission now reaches into the robot's software as well as its machinery. For industrial buyers, that puts technology-transfer terms and supplier continuity on the project schedule. Supplier ownership's changing too: Cognex has completed its RealSense acquisition."
+        }
+      ],
+      "match": 1.0,
+      "result": "ok",
+      "seconds": 15.65
+    },
+    {
+      "id": 15,
+      "speaker": "expert",
+      "voice": "cedar",
+      "file": "015-expert.mp3",
+      "takes": [
+        {
+          "attempt": 1,
+          "match": 1.0,
+          "transcript": "The deal closed for approximately five hundred million dollars, funded from existing cash and investments. RealSense adds depth sensing, helping robots judge distance and understand the space around them. That broadens Cognex's reach beyond identifying, inspecting and measuring products."
+        }
+      ],
+      "match": 1.0,
+      "result": "ok",
+      "seconds": 15.65
+    },
+    {
+      "id": 16,
+      "speaker": "host",
+      "voice": "marin",
+      "file": "016-host.mp3",
+      "takes": [
+        {
+          "attempt": 1,
+          "match": 1.0,
+          "transcript": "Does an existing customer need to prepare for a platform change?"
+        }
+      ],
+      "match": 1.0,
+      "result": "ok",
+      "seconds": 3.4
+    },
+    {
+      "id": 17,
+      "speaker": "expert",
+      "voice": "cedar",
+      "file": "017-expert.mp3",
+      "takes": [
+        {
+          "attempt": 1,
+          "match": 1.0,
+          "transcript": "Both chief executives say the businesses will operate independently through twenty twenty-seven. Existing customer teams, channels and support will stay in place. The closing's documented in a securities filing; the continuity commitment comes from the companies."
+        }
+      ],
+      "match": 1.0,
+      "result": "ok",
+      "seconds": 14.35
+    },
+    {
+      "id": 18,
+      "speaker": "host",
+      "voice": "marin",
+      "file": "018-host.mp3",
+      "takes": [
+        {
+          "attempt": 1,
+          "match": 1.0,
+          "transcript": "The ownership change is complete, with separate operations promised through next year. That gives Cognex a broader position across factory vision and robot perception, while customers retain their current support arrangements. TerraFirma offers another supplier model: buying completed construction work."
+        }
+      ],
+      "match": 1.0,
+      "result": "ok",
+      "seconds": 18.75
+    },
+    {
+      "id": 19,
+      "speaker": "expert",
+      "voice": "cedar",
+      "file": "019-expert.mp3",
+      "takes": [
+        {
+          "attempt": 1,
+          "match": 1.0,
+          "transcript": "TerraFirma raised two hundred ninety million dollars to expand its robot-assisted construction business. It delivers earthworks using its own crews, machines and software. The company reports an eighty-machine fleet, with remote pilots supervising three to four machines and taking control when needed."
+        }
+      ],
+      "match": 1.0,
+      "result": "ok",
+      "seconds": 16.8
+    },
+    {
+      "id": 20,
+      "speaker": "host",
+      "voice": "marin",
+      "file": "020-host.mp3",
+      "takes": [
+        {
+          "attempt": 1,
+          "match": 1.0,
+          "transcript": "What does that change for an infrastructure owner commissioning the work?"
+        }
+      ],
+      "match": 1.0,
+      "result": "ok",
+      "seconds": 3.4
+    },
+    {
+      "id": 21,
+      "speaker": "expert",
+      "voice": "cedar",
+      "file": "021-expert.mp3",
+      "takes": [
+        {
+          "attempt": 1,
+          "match": 1.0,
+          "transcript": "The contractor carries the equipment-utilisation and technology-integration risk. The owner buys an accountable construction outcome. The lead investor confirms the financing, while operating-scale claims lack customer or independent corroboration. Human intervention's explicitly part of the service."
+        }
+      ],
+      "match": 1.0,
+      "result": "ok",
+      "seconds": 16.05
+    },
+    {
+      "id": 22,
+      "speaker": "host",
+      "voice": "marin",
+      "file": "022-host.mp3",
+      "takes": [
+        {
+          "attempt": 1,
+          "match": 1.0,
+          "transcript": "Fresh capital's backing an integrated earthworks contractor. For infrastructure owners, that creates another route to automation without owning the machines; competition centres on delivering the job. Shimizu's approaching construction automation through a narrower task: site patrols."
+        }
+      ],
+      "match": 1.0,
+      "result": "ok",
+      "seconds": 17.25
+    },
+    {
+      "id": 23,
+      "speaker": "expert",
+      "voice": "cedar",
+      "file": "023-expert.mp3",
+      "takes": [
+        {
+          "attempt": 1,
+          "match": 1.0,
+          "transcript": "Shimizu has developed Robo Buddy Crew with XNOVA and plans initial site introduction before year-end. It quotes about three hundred thousand yen per robot per month, with up to four hours per charge. The four-legged robot combines site drawings, a panoramic camera and image analysis to map observations onto floor plans."
+        }
+      ],
+      "match": 1.0,
+      "result": "ok",
+      "seconds": 18.7
+    },
+    {
+      "id": 24,
+      "speaker": "host",
+      "voice": "marin",
+      "file": "024-host.mp3",
+      "takes": [
+        {
+          "attempt": 1,
+          "match": 1.0,
+          "transcript": "A monthly price makes this tangible. What work's it intended to take on?"
+        }
+      ],
+      "match": 1.0,
+      "result": "ok",
+      "seconds": 4.05
+    },
+    {
+      "id": 25,
+      "speaker": "expert",
+      "voice": "cedar",
+      "file": "025-expert.mp3",
+      "takes": [
+        {
+          "attempt": 1,
+          "match": 1.0,
+          "transcript": "Routine site records, progress checks and observations, using Shimizu's construction and safety rules. The intended operator confirms the plan and indicative price, but completed operating results aren't verified. That monthly figure isn't a demonstrated cost per inspection."
+        }
+      ],
+      "match": 1.0,
+      "result": "ok",
+      "seconds": 16.45
+    },
+    {
+      "id": 26,
+      "speaker": "host",
+      "voice": "marin",
+      "file": "026-host.mp3",
+      "takes": [
+        {
+          "attempt": 1,
+          "match": 1.0,
+          "transcript": "Here we've got a construction company defining the workflow, price benchmark and introduction window. For site leaders, the useful shift's a patrol service shaped around familiar reporting work. That connects back to Hyundai: start with the operation the robot serves."
+        }
+      ],
+      "match": 1.0,
+      "result": "ok",
+      "seconds": 16.95
+    },
+    {
+      "id": 27,
+      "speaker": "expert",
+      "voice": "cedar",
+      "file": "027-expert.mp3",
+      "takes": [
+        {
+          "attempt": 1,
+          "match": 1.0,
+          "transcript": "This week links factory integration, supplier access and new ways to buy automated work. The strongest operating example comes from Hyundai; elsewhere, announced commitments still need execution. Watch China's software-licensing guidance before December twenty-ninth: it could affect projects even where the hardware's exempt."
+        }
+      ],
+      "match": 1.0,
+      "result": "ok",
+      "seconds": 20.7
+    },
+    {
+      "id": 28,
+      "speaker": "host",
+      "voice": "marin",
+      "file": "028-host.mp3",
+      "takes": [
+        {
+          "attempt": 1,
+          "match": 1.0,
+          "transcript": "Thanks for listening to Industrial AI Weekly. See you next Friday."
+        }
+      ],
+      "match": 1.0,
+      "result": "ok",
+      "seconds": 3.5
+    }
+  ]
+}
