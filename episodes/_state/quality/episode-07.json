@@ -1,0 +1,125 @@
+{
+  "episode_number": 7,
+  "title": "Making Robots Part of the Operation",
+  "generated_at": "2026-12-04T08:51:20.077+01:00",
+  "research_diagnostics": {
+    "scan_calls": 3,
+    "scan_calls_parsed": 3,
+    "scan_searches": 57,
+    "raw_candidates": 36,
+    "longlist_count": 27,
+    "lanes_searched": [
+      "Humanoid and general-purpose robots doing real work in factories or warehouses",
+      "Industrial robot arms, collaborative robots and automation vendors",
+      "Warehouse, fulfilment and logistics automation",
+      "Mining, construction, ports, agriculture and energy automation",
+      "AI models and software for robots aimed at industrial tasks",
+      "Deployments and rollouts announced by companies that use the technology",
+      "Funding rounds, acquisitions, partnerships and joint ventures",
+      "Robot hardware, components and supply chain",
+      "Safety standards, certification, regulation and government programmes",
+      "China, Japan and South Korea",
+      "Europe",
+      "Research papers and open-source releases with near-term industrial relevance"
+    ],
+    "scan_parse_ok": true,
+    "deepen_searches": 30,
+    "deepen_status": "completed",
+    "text_fields_with_links_stripped": 0,
+    "final_story_count": 8
+  },
+  "audit": {
+    "status": "ok",
+    "enforcement": {
+      "link_checks_unavailable": false,
+      "dead_links_removed": [],
+      "stories_dropped": [],
+      "confidence_capped": [],
+      "story_selection": {
+        "status": "ok",
+        "max_stories": 7,
+        "considered": 8,
+        "kept_count": 5,
+        "kept": [
+          {
+            "rank": 1,
+            "research_rank": 1,
+            "title": "China announces December 29 export licensing for specified legged robots and software",
+            "story_of_the_week": true,
+            "reason": "New export licensing for specified robots and software creates a concrete procurement and project-scheduling risk for industrial buyers sourcing from China."
+          },
+          {
+            "rank": 2,
+            "research_rank": 2,
+            "title": "Hyundai completes ₩2.6 trillion Ulsan factory combining AI inspection and robotic assembly",
+            "story_of_the_week": false,
+            "reason": "Hyundai provides a customer-confirmed example of integrated factory automation now operating at a major manufacturing site, although savings remain undisclosed."
+          },
+          {
+            "rank": 3,
+            "research_rank": 5,
+            "title": "Cognex closes $500 million RealSense acquisition and preserves separate operations through 2027",
+            "story_of_the_week": false,
+            "reason": "The completed $500 million acquisition changes ownership of a significant robot-perception supplier, with a concrete continuity policy for customers through 2027."
+          },
+          {
+            "rank": 4,
+            "research_rank": 3,
+            "title": "TerraFirma raises $290 million to expand its robot-assisted construction business",
+            "story_of_the_week": false,
+            "reason": "The investor-confirmed $290 million round backs a consequential alternative to buying autonomy equipment—contracting for completed earthworks—though operating claims remain uncorroborated."
+          },
+          {
+            "rank": 5,
+            "research_rank": 8,
+            "title": "Shimizu plans construction patrol robots at approximately ¥300,000 a month",
+            "story_of_the_week": false,
+            "reason": "A major construction operator's near-term introduction plan and indicative monthly price give peers a useful procurement benchmark, despite the lack of completed deployment results."
+          }
+        ],
+        "cut": [
+          {
+            "research_rank": 4,
+            "title": "Flexion reports faster robot-skill development with its new simulation training system",
+            "reason": "This training-system update rests on selected vendor trials and offers less immediate decision value than the regulation, factory investment and supplier changes."
+          },
+          {
+            "research_rank": 6,
+            "title": "NVIDIA reports IEC 61508 certification for its IGX Thor chip",
+            "reason": "A vendor-reported component certification without a retrievable certificate or demonstrated system-level savings is too narrow for this week's episode."
+          },
+          {
+            "research_rank": 7,
+            "title": "Boston Dynamics reports 50 million boxes unloaded by its commercial Stretch fleet",
+            "reason": "The vendor-reported unloading milestone adds neither a new customer commitment nor site-level economics, making it weaker than Hyundai's customer-confirmed operating factory."
+          }
+        ]
+      }
+    },
+    "link_check_summary": {
+      "reachable": 16,
+      "blocked": 2,
+      "dead": 0,
+      "error": 0,
+      "unreachable": 0,
+      "non_canonical": 0
+    }
+  },
+  "lessons": {
+    "checked": 0,
+    "pass": 0,
+    "fail": 0,
+    "not_applicable": 0,
+    "not_checked": 0,
+    "results": [],
+    "parse_ok": true
+  },
+  "covered_story_ranks": [
+    2,
+    1,
+    3,
+    4,
+    5
+  ],
+  "ai_disclosure_after_segment": 3
+}
