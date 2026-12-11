@@ -1,0 +1,524 @@
+{
+  "model": "gpt-realtime-2.1-mini",
+  "voiced": 32,
+  "ok": 32,
+  "accepted_with_warning": 0,
+  "failed_or_drifted": 0,
+  "accept_match": 0.92,
+  "floor_match": 0.8,
+  "seconds_taken": 37.2,
+  "lines": [
+    {
+      "id": 1,
+      "speaker": "host",
+      "voice": "marin",
+      "file": "001-host.mp3",
+      "takes": [
+        {
+          "attempt": 1,
+          "match": 1.0,
+          "transcript": "Oxa's safety-certified autonomous terminal tractors are shipping to Dubai. This week, the connecting thread is what gets industrial robots through the factory gate."
+        }
+      ],
+      "match": 1.0,
+      "result": "ok",
+      "seconds": 8.25
+    },
+    {
+      "id": 2,
+      "speaker": "host",
+      "voice": "marin",
+      "file": "002-host.mp3",
+      "takes": [
+        {
+          "attempt": 1,
+          "match": 1.0,
+          "transcript": "Welcome to Industrial AI Weekly. I'm Sarah. Daniel, we've got progress on several fronts."
+        }
+      ],
+      "match": 1.0,
+      "result": "ok",
+      "seconds": 6.05
+    },
+    {
+      "id": 3,
+      "speaker": "expert",
+      "voice": "cedar",
+      "file": "003-expert.mp3",
+      "takes": [
+        {
+          "attempt": 1,
+          "match": 1.0,
+          "transcript": "Hi, everyone. I'm Daniel. Safety, integration and flexibility all feature this week."
+        }
+      ],
+      "match": 1.0,
+      "result": "ok",
+      "seconds": 5.35
+    },
+    {
+      "id": 4,
+      "speaker": "host",
+      "voice": "marin",
+      "file": "004-host.mp3",
+      "takes": [
+        {
+          "attempt": 1,
+          "match": 1.0,
+          "transcript": "Before we start, a quick note: to spare you our German accents, the voices you're hearing are AI-generated."
+        }
+      ],
+      "match": 1.0,
+      "result": "ok",
+      "seconds": 6.95
+    },
+    {
+      "id": 5,
+      "speaker": "expert",
+      "voice": "cedar",
+      "file": "005-expert.mp3",
+      "takes": [
+        {
+          "attempt": 1,
+          "match": 1.0,
+          "transcript": "Let's go!"
+        }
+      ],
+      "match": 1.0,
+      "result": "ok",
+      "seconds": 0.8
+    },
+    {
+      "id": 6,
+      "speaker": "host",
+      "voice": "marin",
+      "file": "006-host.mp3",
+      "takes": [
+        {
+          "attempt": 1,
+          "match": 1.0,
+          "transcript": "Oxa's tractor certification covers AI-based collision avoidance. What's changed for port operators?"
+        }
+      ],
+      "match": 1.0,
+      "result": "ok",
+      "seconds": 6.05
+    },
+    {
+      "id": 7,
+      "speaker": "expert",
+      "voice": "cedar",
+      "file": "007-expert.mp3",
+      "takes": [
+        {
+          "attempt": 1,
+          "match": 1.0,
+          "transcript": "There's now an assessed, integrated machine with AI performing safety functions. TÜV SÜD assessed one tractor configuration under the EU Machinery Regulation. Oxa also takes manufacturer responsibility for the complete machine. That matters when a port operator has to approve equipment working around people."
+        }
+      ],
+      "match": 1.0,
+      "result": "ok",
+      "seconds": 18.65
+    },
+    {
+      "id": 8,
+      "speaker": "host",
+      "voice": "marin",
+      "file": "008-host.mp3",
+      "takes": [
+        {
+          "attempt": 1,
+          "match": 1.0,
+          "transcript": "And those Dubai shipments—are they already moving freight?"
+        }
+      ],
+      "match": 1.0,
+      "result": "ok",
+      "seconds": 4.0
+    },
+    {
+      "id": 9,
+      "speaker": "expert",
+      "voice": "cedar",
+      "file": "009-expert.mp3",
+      "takes": [
+        {
+          "attempt": 1,
+          "match": 1.0,
+          "transcript": "They're shipping for planned port operations. A TÜV SÜD executive confirms the assessment in Oxa's release; productive operation hasn't yet been established. The concrete advance is a certified tractor configuration and an accountable manufacturer. That could remove a procurement obstacle for ports considering autonomous yard transport."
+        }
+      ],
+      "match": 1.0,
+      "result": "ok",
+      "seconds": 17.6
+    },
+    {
+      "id": 10,
+      "speaker": "host",
+      "voice": "marin",
+      "file": "010-host.mp3",
+      "takes": [
+        {
+          "attempt": 1,
+          "match": 1.0,
+          "transcript": "Safety approval opens one gate. Anduril's welding programme brings us to another: qualifying the work itself."
+        }
+      ],
+      "match": 1.0,
+      "result": "ok",
+      "seconds": 7.35
+    },
+    {
+      "id": 11,
+      "speaker": "expert",
+      "voice": "cedar",
+      "file": "011-expert.mp3",
+      "takes": [
+        {
+          "attempt": 1,
+          "match": 1.0,
+          "transcript": "Anduril has selected Path Robotics for submarine-structure welding. Systems are already installed at its 160,000-square-foot protofactory in Orange County, developing welding processes. The planned expansion is into its shipyard in Baltimore County, Maryland."
+        }
+      ],
+      "match": 1.0,
+      "result": "ok",
+      "seconds": 15.3
+    },
+    {
+      "id": 12,
+      "speaker": "host",
+      "voice": "marin",
+      "file": "012-host.mp3",
+      "takes": [
+        {
+          "attempt": 1,
+          "match": 1.0,
+          "transcript": "What's the attraction for large structures, where parts don't always fit perfectly?"
+        }
+      ],
+      "match": 1.0,
+      "result": "ok",
+      "seconds": 5.0
+    },
+    {
+      "id": 13,
+      "speaker": "expert",
+      "voice": "cedar",
+      "file": "013-expert.mp3",
+      "takes": [
+        {
+          "attempt": 1,
+          "match": 1.0,
+          "transcript": "The system scans weld seams and adjusts for gaps and differences between parts. That's useful where fixed robot programmes struggle with variation. Anduril confirms the relationship and process-development installation, though qualified production performance is still to come."
+        }
+      ],
+      "match": 1.0,
+      "result": "ok",
+      "seconds": 15.15
+    },
+    {
+      "id": 14,
+      "speaker": "host",
+      "voice": "marin",
+      "file": "014-host.mp3",
+      "takes": [
+        {
+          "attempt": 1,
+          "match": 1.0,
+          "transcript": "So adaptive welding has a named shipbuilding customer and an installed development programme. For manufacturers, the opportunity is automating work despite part variation. Germany's new factory research programme tackles the coordination around that work."
+        }
+      ],
+      "match": 1.0,
+      "result": "ok",
+      "seconds": 15.1
+    },
+    {
+      "id": 15,
+      "speaker": "expert",
+      "voice": "cedar",
+      "file": "015-expert.mp3",
+      "takes": [
+        {
+          "attempt": 1,
+          "match": 1.0,
+          "transcript": "Germany's committed about 76 million euros over three years to a Siemens-led consortium. It brings together 27 industrial and research partners. The project started this month, aiming to connect production-control AI, robotics and machinery communication."
+        }
+      ],
+      "match": 1.0,
+      "result": "ok",
+      "seconds": 15.6
+    },
+    {
+      "id": 16,
+      "speaker": "host",
+      "voice": "marin",
+      "file": "016-host.mp3",
+      "takes": [
+        {
+          "attempt": 1,
+          "match": 1.0,
+          "transcript": "Where does that help a factory already buying capable robots?"
+        }
+      ],
+      "match": 1.0,
+      "result": "ok",
+      "seconds": 3.9
+    },
+    {
+      "id": 17,
+      "speaker": "expert",
+      "voice": "cedar",
+      "file": "017-expert.mp3",
+      "takes": [
+        {
+          "attempt": 1,
+          "match": 1.0,
+          "transcript": "Individual machines still need to coordinate production and check decisions before acting. This programme targets those connections, including shared ways for machines to communicate. Two consortium participants substantiate the funding; autonomous factory operation is the research objective."
+        }
+      ],
+      "match": 1.0,
+      "result": "ok",
+      "seconds": 16.0
+    },
+    {
+      "id": 18,
+      "speaker": "host",
+      "voice": "marin",
+      "file": "018-host.mp3",
+      "takes": [
+        {
+          "attempt": 1,
+          "match": 1.0,
+          "transcript": "That's a funded effort to build shared factory infrastructure. Reusable components could reduce manufacturers' integration work. AMD's acquisition approaches that same engineering burden from the robot-development side."
+        }
+      ],
+      "match": 1.0,
+      "result": "ok",
+      "seconds": 11.8
+    },
+    {
+      "id": 19,
+      "speaker": "expert",
+      "voice": "cedar",
+      "file": "019-expert.mp3",
+      "takes": [
+        {
+          "attempt": 1,
+          "match": 1.0,
+          "transcript": "AMD has acquired Warsaw-based Robotec.ai, bringing robotics simulation technology and engineers in-house. Its capabilities let developers connect real robot computers to simulated environments. They can test design choices before committing to a physical machine."
+        }
+      ],
+      "match": 1.0,
+      "result": "ok",
+      "seconds": 15.75
+    },
+    {
+      "id": 20,
+      "speaker": "host",
+      "voice": "marin",
+      "file": "020-host.mp3",
+      "takes": [
+        {
+          "attempt": 1,
+          "match": 1.0,
+          "transcript": "Why should an equipment manufacturer care who owns the simulation tools?"
+        }
+      ],
+      "match": 1.0,
+      "result": "ok",
+      "seconds": 4.1
+    },
+    {
+      "id": 21,
+      "speaker": "expert",
+      "voice": "cedar",
+      "file": "021-expert.mp3",
+      "takes": [
+        {
+          "attempt": 1,
+          "match": 1.0,
+          "transcript": "Those tools influence hardware selection and engineering workflows. AMD wants developers to evaluate where computing belongs across sensors, motors and central processors. Both companies confirm the completed acquisition; customer engineering savings are still prospective."
+        }
+      ],
+      "match": 1.0,
+      "result": "ok",
+      "seconds": 15.45
+    },
+    {
+      "id": 22,
+      "speaker": "host",
+      "voice": "marin",
+      "file": "022-host.mp3",
+      "takes": [
+        {
+          "attempt": 1,
+          "match": 1.0,
+          "transcript": "So AMD now owns more of the robot-development toolkit. Supplier competition increasingly includes the work required to design and validate a machine. AEON's warehouse agreement shifts that focus to installation and ongoing operation."
+        }
+      ],
+      "match": 1.0,
+      "result": "ok",
+      "seconds": 14.45
+    },
+    {
+      "id": 23,
+      "speaker": "expert",
+      "voice": "cedar",
+      "file": "023-expert.mp3",
+      "takes": [
+        {
+          "attempt": 1,
+          "match": 1.0,
+          "transcript": "AEON and Telexistence have announced a warehouse retrofit partnership. They'll introduce robots that unload cases from pallets and jointly develop two-arm case-loading robots. The proposed subscription service emphasises movable equipment, supplier-managed operation and recovery when a robot needs help."
+        }
+      ],
+      "match": 1.0,
+      "result": "ok",
+      "seconds": 18.7
+    },
+    {
+      "id": 24,
+      "speaker": "host",
+      "voice": "marin",
+      "file": "024-host.mp3",
+      "takes": [
+        {
+          "attempt": 1,
+          "match": 1.0,
+          "transcript": "Movable equipment sounds useful when the logistics network changes. Does subscription settle the cost argument?"
+        }
+      ],
+      "match": 1.0,
+      "result": "ok",
+      "seconds": 6.3
+    },
+    {
+      "id": 25,
+      "speaker": "expert",
+      "voice": "cedar",
+      "file": "025-expert.mp3",
+      "takes": [
+        {
+          "attempt": 1,
+          "match": 1.0,
+          "transcript": "It changes how spending is structured. Lower upfront expenditure doesn't establish lower lifetime cost. AEON's president confirms the selection, but the announcement establishes an agreement, with operating economics still untested."
+        }
+      ],
+      "match": 1.0,
+      "result": "ok",
+      "seconds": 12.75
+    },
+    {
+      "id": 26,
+      "speaker": "host",
+      "voice": "marin",
+      "file": "026-host.mp3",
+      "takes": [
+        {
+          "attempt": 1,
+          "match": 1.0,
+          "transcript": "The new offer combines warehouse retrofits with subscription-based, relocatable automation. That makes flexibility across buildings a procurement consideration alongside capacity. Hai Robotics gives us the week's larger warehouse demand signal."
+        }
+      ],
+      "match": 1.0,
+      "result": "ok",
+      "seconds": 14.2
+    },
+    {
+      "id": 27,
+      "speaker": "expert",
+      "voice": "cedar",
+      "file": "027-expert.mp3",
+      "takes": [
+        {
+          "attempt": 1,
+          "match": 1.0,
+          "transcript": "Hai Robotics reports more than 20,000 rack-climbing robots under contract by November's end. That's double its August milestone. Six projects each exceed a thousand contracted robots."
+        }
+      ],
+      "match": 1.0,
+      "result": "ok",
+      "seconds": 11.65
+    },
+    {
+      "id": 28,
+      "speaker": "host",
+      "voice": "marin",
+      "file": "028-host.mp3",
+      "takes": [
+        {
+          "attempt": 1,
+          "match": 1.0,
+          "transcript": "Orders at that scale put pressure on delivery. Is there an example of expansion inside an existing warehouse?"
+        }
+      ],
+      "match": 1.0,
+      "result": "ok",
+      "seconds": 7.9
+    },
+    {
+      "id": 29,
+      "speaker": "expert",
+      "voice": "cedar",
+      "file": "029-expert.mp3",
+      "takes": [
+        {
+          "attempt": 1,
+          "match": 1.0,
+          "transcript": "Hai describes ANTA expanding from 125 to 291 robots within its existing system footprint. It says implementation took just over six weeks without disrupting the first phase. All those figures come from Hai, and the 20,000 total counts contracts rather than commissioned machines."
+        }
+      ],
+      "match": 1.0,
+      "result": "ok",
+      "seconds": 18.6
+    },
+    {
+      "id": 30,
+      "speaker": "host",
+      "voice": "marin",
+      "file": "030-host.mp3",
+      "takes": [
+        {
+          "attempt": 1,
+          "match": 1.0,
+          "transcript": "The fresh development is a doubled contracted base, including six very large projects. For warehouse operators, that signals supplier delivery and support capacity becoming more important as orders scale."
+        }
+      ],
+      "match": 1.0,
+      "result": "ok",
+      "seconds": 13.2
+    },
+    {
+      "id": 31,
+      "speaker": "expert",
+      "voice": "cedar",
+      "file": "031-expert.mp3",
+      "takes": [
+        {
+          "attempt": 1,
+          "match": 1.0,
+          "transcript": "Across the week, progress came through safety assurance, production development and easier integration. Those steps shape whether industrial AI can become useful operating capacity. One specific thing to watch is Anduril moving from welding-process development to accepted production welds."
+        }
+      ],
+      "match": 1.0,
+      "result": "ok",
+      "seconds": 21.45
+    },
+    {
+      "id": 32,
+      "speaker": "host",
+      "voice": "marin",
+      "file": "032-host.mp3",
+      "takes": [
+        {
+          "attempt": 1,
+          "match": 1.0,
+          "transcript": "Thanks for listening to Industrial AI Weekly. See you next Friday."
+        }
+      ],
+      "match": 1.0,
+      "result": "ok",
+      "seconds": 7.55
+    }
+  ]
+}
