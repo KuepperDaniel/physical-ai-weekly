@@ -1,0 +1,133 @@
+{
+  "episode_number": 8,
+  "title": "Getting Robots Through the Factory Gate",
+  "generated_at": "2026-12-11T08:45:15.835+01:00",
+  "research_diagnostics": {
+    "scan_calls": 3,
+    "scan_calls_parsed": 3,
+    "scan_searches": 51,
+    "raw_candidates": 36,
+    "longlist_count": 31,
+    "lanes_searched": [
+      "1. Humanoid and general-purpose robots doing real work in factories or warehouses",
+      "2. Industrial robot arms, collaborative robots and automation vendors",
+      "3. Warehouse, fulfilment and logistics automation",
+      "4. Mining, construction, ports, agriculture and energy automation",
+      "AI models and software for robots aimed at industrial tasks",
+      "Deployments and rollouts announced by companies that use the technology",
+      "Funding rounds, acquisitions, partnerships and joint ventures",
+      "Robot hardware, components and supply chain",
+      "Safety standards, certification, regulation and government programmes",
+      "China, Japan and South Korea",
+      "Europe",
+      "Research papers and open-source releases with near-term industrial relevance"
+    ],
+    "scan_parse_ok": true,
+    "deepen_searches": 17,
+    "deepen_status": "completed",
+    "text_fields_with_links_stripped": 0,
+    "final_story_count": 9
+  },
+  "audit": {
+    "status": "ok",
+    "enforcement": {
+      "link_checks_unavailable": false,
+      "dead_links_removed": [],
+      "stories_dropped": [],
+      "confidence_capped": [],
+      "story_selection": {
+        "status": "ok",
+        "max_stories": 7,
+        "considered": 9,
+        "kept_count": 6,
+        "kept": [
+          {
+            "rank": 1,
+            "research_rank": 1,
+            "title": "Oxa announces safety certification for autonomous terminal tractor and starts Dubai shipments",
+            "story_of_the_week": true,
+            "reason": "Certification of AI safety functions offers a potentially important procurement route for ports and yards, although shipments do not yet establish operating performance."
+          },
+          {
+            "rank": 2,
+            "research_rank": 3,
+            "title": "Anduril selects Path Robotics for submarine-structure welding",
+            "story_of_the_week": false,
+            "reason": "Anduril’s confirmed selection makes adaptive welding a concrete supplier decision in submarine manufacturing, with installed systems supporting process development."
+          },
+          {
+            "rank": 3,
+            "research_rank": 5,
+            "title": "Germany commits approximately €76 million to Siemens-led autonomous-factory research",
+            "story_of_the_week": false,
+            "reason": "Germany’s €76 million commitment brings substantial public funding and 27 partners to factory-wide integration problems that individual robot products cannot solve alone."
+          },
+          {
+            "rank": 4,
+            "research_rank": 2,
+            "title": "AMD acquires Robotec.ai to expand its robotics simulation business",
+            "story_of_the_week": false,
+            "reason": "AMD’s completed acquisition signals that competition for industrial robotics customers increasingly includes the simulation tools that shape hardware choices."
+          },
+          {
+            "rank": 5,
+            "research_rank": 6,
+            "title": "AEON selects Telexistence for subscription-based warehouse retrofits",
+            "story_of_the_week": false,
+            "reason": "AEON’s confirmed selection highlights relocatable equipment and supplier-managed subscriptions as practical procurement options for existing warehouses, without establishing cost savings."
+          },
+          {
+            "rank": 6,
+            "research_rank": 7,
+            "title": "Hai Robotics reports more than 20,000 HaiClimber robots under contract",
+            "story_of_the_week": false,
+            "reason": "A doubling of reported contracted demand to more than 20,000 robots is a meaningful warehouse-market signal, provided the episode clearly separates orders from operating installations."
+          }
+        ],
+        "cut": [
+          {
+            "research_rank": 4,
+            "title": "Reflection introduces RM-1 for demonstration-led precision assembly",
+            "reason": "Limited internal assembly tests and undisclosed customer economics make this launch less consequential than the confirmed industrial commitments elsewhere in the episode."
+          },
+          {
+            "research_rank": 8,
+            "title": "MIT and Boston University rehearse robot plans before physical execution",
+            "reason": "The small, unreplicated study offers less immediate decision value than the funded industrial program and concrete supplier commitments selected this week."
+          },
+          {
+            "research_rank": 9,
+            "title": "THG reports higher peak sortation volumes with its Libiao robot system",
+            "reason": "Higher volume through an existing system is useful operational context but does not establish productivity or cost improvements strong enough to displace the larger developments."
+          }
+        ]
+      }
+    },
+    "link_check_summary": {
+      "reachable": 14,
+      "blocked": 1,
+      "dead": 0,
+      "error": 1,
+      "unreachable": 0,
+      "non_canonical": 0
+    }
+  },
+  "lessons": {
+    "checked": 0,
+    "pass": 0,
+    "fail": 0,
+    "not_applicable": 0,
+    "not_checked": 0,
+    "results": [],
+    "parse_ok": true
+  },
+  "covered_story_ranks": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+  ],
+  "ai_disclosure_after_segment": 3
+}

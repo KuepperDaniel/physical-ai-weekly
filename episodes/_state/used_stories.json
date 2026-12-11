@@ -365,6 +365,42 @@
       "url": "https://www.shimz.co.jp/company/about/news-release/2026/2026050.html",
       "episode": 7,
       "week": "2026-12-04"
+    },
+    {
+      "title": "Oxa announces safety certification for autonomous terminal tractor and starts Dubai shipments",
+      "url": "https://oxa.tech/news-and-insights/oxa-launches-oxa-nexsys/",
+      "episode": 8,
+      "week": "2026-12-11"
+    },
+    {
+      "title": "Anduril selects Path Robotics for submarine-structure welding",
+      "url": "https://www.path-robotics.com/news/anduril-selects-path-robotics-physical-ai-american-shipbuilding",
+      "episode": 8,
+      "week": "2026-12-11"
+    },
+    {
+      "title": "Germany commits approximately €76 million to Siemens-led autonomous-factory research",
+      "url": "https://www.dfki.de/en/web/news/cortex-industrial-dfki-arbeitet-an-ki-bausteinen-fuer-die-autonom-gesteuerte-fabrik",
+      "episode": 8,
+      "week": "2026-12-11"
+    },
+    {
+      "title": "AMD acquires Robotec.ai to expand its robotics simulation business",
+      "url": "https://newsroom.amd.com/news/amd-deal-advances-physical-ai-robotics-simulation/",
+      "episode": 8,
+      "week": "2026-12-11"
+    },
+    {
+      "title": "AEON selects Telexistence for subscription-based warehouse retrofits",
+      "url": "https://tx-inc.com/en/blog/2026/12/10/12912/",
+      "episode": 8,
+      "week": "2026-12-11"
+    },
+    {
+      "title": "Hai Robotics reports more than 20,000 HaiClimber robots under contract",
+      "url": "https://www.hairobotics.com/news/haipick-climb-reaches-20000-robots-worldwide-doubling-just-months",
+      "episode": 8,
+      "week": "2026-12-11"
     }
   ]
 }
