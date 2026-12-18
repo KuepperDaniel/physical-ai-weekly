@@ -1,0 +1,136 @@
+{
+  "episode_number": 9,
+  "title": "Beyond the Robot Demo",
+  "generated_at": "2026-12-18T08:45:54.676+01:00",
+  "research_diagnostics": {
+    "scan_calls": 3,
+    "scan_calls_parsed": 3,
+    "scan_searches": 43,
+    "raw_candidates": 36,
+    "longlist_count": 28,
+    "lanes_searched": [
+      "Humanoid and general-purpose robots doing real work in factories or warehouses",
+      "Industrial robot arms, collaborative robots and automation vendors",
+      "Warehouse, fulfilment and logistics automation",
+      "Mining, construction, ports, agriculture and energy automation",
+      "AI models and software for robots aimed at industrial tasks",
+      "Deployments and rollouts announced by companies that use the technology",
+      "Funding rounds, acquisitions, partnerships and joint ventures",
+      "Robot hardware, components and supply chain",
+      "Safety standards, certification, regulation and government programmes",
+      "China, Japan and South Korea",
+      "Europe",
+      "Research papers and open-source releases with near-term industrial relevance"
+    ],
+    "scan_parse_ok": true,
+    "deepen_searches": 17,
+    "deepen_status": "completed",
+    "text_fields_with_links_stripped": 0,
+    "final_story_count": 9
+  },
+  "audit": {
+    "status": "ok",
+    "enforcement": {
+      "link_checks_unavailable": false,
+      "dead_links_removed": [],
+      "stories_dropped": [],
+      "confidence_capped": [],
+      "story_selection": {
+        "status": "ok",
+        "max_stories": 7,
+        "considered": 9,
+        "kept_count": 7,
+        "kept": [
+          {
+            "rank": 1,
+            "research_rank": 2,
+            "title": "European Commission adopts approximately 800 standards for the new Machinery Regulation",
+            "story_of_the_week": true,
+            "reason": "The adopted standards package has the broadest immediate consequence for machinery procurement and compliance planning ahead of the regulation taking effect in 2027."
+          },
+          {
+            "rank": 2,
+            "research_rank": 8,
+            "title": "Körber agrees to acquire Infios’s 600-person automated-warehouse software business",
+            "story_of_the_week": false,
+            "reason": "The binding transfer of a substantial warehouse-software business changes supplier accountability for integration and support, making it relevant to purchasing and contract decisions."
+          },
+          {
+            "rank": 3,
+            "research_rank": 6,
+            "title": "Saddle Creek uses the same two Pixmo robots for unloading and palletizing",
+            "story_of_the_week": false,
+            "reason": "Saddle Creek’s reuse of the same robots across two receiving tasks gives operators a concrete reason to reconsider dedicated-equipment purchases and utilization assumptions."
+          },
+          {
+            "rank": 4,
+            "research_rank": 7,
+            "title": "SOLV Energy expands Gritt robotic solar installation work across a 200 MW programme",
+            "story_of_the_week": false,
+            "reason": "SOLV Energy’s expansion across three projects is a consequential customer commitment to robotic construction, provided the programme scope is not presented as completed output."
+          },
+          {
+            "rank": 5,
+            "research_rank": 3,
+            "title": "Boston Dynamics publishes Atlas factory-workflow results with human help required about every 20 minutes",
+            "story_of_the_week": false,
+            "reason": "Atlas’s disclosed intervention frequency gives factory leaders unusually useful evidence for challenging humanoid staffing assumptions and interpreting headline completion rates."
+          },
+          {
+            "rank": 6,
+            "research_rank": 1,
+            "title": "Physical Intelligence introduces π1 as Reuters reports more than $1.5 billion in new funding",
+            "story_of_the_week": false,
+            "reason": "The new training approach and measured multi-step industrial tasks make this a meaningful robot-model development, although neither the results nor the reported financing establishes production economics."
+          },
+          {
+            "rank": 7,
+            "research_rank": 4,
+            "title": "UL Solutions certifies LG’s industrial robot AI software under UL 3115",
+            "story_of_the_week": false,
+            "reason": "Independent certification of industrial robot AI software creates a concrete supplier-assurance reference, distinct from machinery compliance and unsupported productivity claims."
+          }
+        ],
+        "cut": [
+          {
+            "research_rank": 5,
+            "title": "Amazon FAR and university collaborators release Ora robot-model weights and inference code",
+            "reason": "Commercially reusable model weights are useful to developers, but this release offers less decision-changing industrial evidence than the selected model, customer and procurement stories."
+          },
+          {
+            "research_rank": 9,
+            "title": "ABB opens OmniCore robot control to Python, C++ and official ROS 2 integration",
+            "reason": "ABB’s supported interfaces are an incremental tooling improvement without measured customer savings, so they lose out to concrete procurement changes and customer operating evidence."
+          }
+        ]
+      }
+    },
+    "link_check_summary": {
+      "reachable": 16,
+      "blocked": 3,
+      "dead": 0,
+      "error": 0,
+      "unreachable": 0,
+      "non_canonical": 0
+    }
+  },
+  "lessons": {
+    "checked": 0,
+    "pass": 0,
+    "fail": 0,
+    "not_applicable": 0,
+    "not_checked": 0,
+    "results": [],
+    "parse_ok": true
+  },
+  "covered_story_ranks": [
+    3,
+    4,
+    5,
+    6,
+    2,
+    1,
+    7
+  ],
+  "ai_disclosure_after_segment": 3
+}
