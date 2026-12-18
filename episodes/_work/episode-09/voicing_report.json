@@ -1,0 +1,604 @@
+{
+  "model": "gpt-realtime-2.1-mini",
+  "voiced": 37,
+  "ok": 37,
+  "accepted_with_warning": 0,
+  "failed_or_drifted": 0,
+  "accept_match": 0.92,
+  "floor_match": 0.8,
+  "seconds_taken": 44.2,
+  "lines": [
+    {
+      "id": 1,
+      "speaker": "host",
+      "voice": "marin",
+      "file": "001-host.mp3",
+      "takes": [
+        {
+          "attempt": 1,
+          "match": 1.0,
+          "transcript": "Two robots at Saddle Creek have unloaded more than eight million pounds. Now they're stacking pallets too. This week, industrial AI moves beyond single tasks—and faces the realities of running whole workflows."
+        }
+      ],
+      "match": 1.0,
+      "result": "ok",
+      "seconds": 14.25
+    },
+    {
+      "id": 2,
+      "speaker": "host",
+      "voice": "marin",
+      "file": "002-host.mp3",
+      "takes": [
+        {
+          "attempt": 1,
+          "match": 1.0,
+          "transcript": "Welcome to Industrial AI Weekly. I'm Sarah. Daniel, what's changing on the ground?"
+        }
+      ],
+      "match": 1.0,
+      "result": "ok",
+      "seconds": 5.8
+    },
+    {
+      "id": 3,
+      "speaker": "expert",
+      "voice": "cedar",
+      "file": "003-expert.mp3",
+      "takes": [
+        {
+          "attempt": 1,
+          "match": 1.0,
+          "transcript": "Hi, I'm Daniel. We're seeing equipment take on more work."
+        }
+      ],
+      "match": 1.0,
+      "result": "ok",
+      "seconds": 3.95
+    },
+    {
+      "id": 4,
+      "speaker": "host",
+      "voice": "marin",
+      "file": "004-host.mp3",
+      "takes": [
+        {
+          "attempt": 1,
+          "match": 1.0,
+          "transcript": "Before we start, a quick note: to spare you our German accents, the voices you're hearing are AI-generated."
+        }
+      ],
+      "match": 1.0,
+      "result": "ok",
+      "seconds": 5.95
+    },
+    {
+      "id": 5,
+      "speaker": "expert",
+      "voice": "cedar",
+      "file": "005-expert.mp3",
+      "takes": [
+        {
+          "attempt": 1,
+          "match": 1.0,
+          "transcript": "Let's go!"
+        }
+      ],
+      "match": 1.0,
+      "result": "ok",
+      "seconds": 0.9
+    },
+    {
+      "id": 6,
+      "speaker": "host",
+      "voice": "marin",
+      "file": "006-host.mp3",
+      "takes": [
+        {
+          "attempt": 1,
+          "match": 1.0,
+          "transcript": "Saddle Creek's same two machines now unload trailers and build pallets?"
+        }
+      ],
+      "match": 1.0,
+      "result": "ok",
+      "seconds": 5.1
+    },
+    {
+      "id": 7,
+      "speaker": "expert",
+      "voice": "cedar",
+      "file": "007-expert.mp3",
+      "takes": [
+        {
+          "attempt": 1,
+          "match": 1.0,
+          "transcript": "Yes. Anyware Robotics says both Pixmo robots can handle either job. Palletizing was added in September, extending equipment already unloading goods. A Saddle Creek executive confirms the added capability didn't increase capital expense. That makes this a concrete example of reusing installed machines."
+        }
+      ],
+      "match": 1.0,
+      "result": "ok",
+      "seconds": 18.25
+    },
+    {
+      "id": 8,
+      "speaker": "host",
+      "voice": "marin",
+      "file": "008-host.mp3",
+      "takes": [
+        {
+          "attempt": 1,
+          "match": 1.0,
+          "transcript": "Does that mean a warehouse can start treating robots as a shared labor pool?"
+        }
+      ],
+      "match": 1.0,
+      "result": "ok",
+      "seconds": 4.7
+    },
+    {
+      "id": 9,
+      "speaker": "expert",
+      "voice": "cedar",
+      "file": "009-expert.mp3",
+      "takes": [
+        {
+          "attempt": 1,
+          "match": 1.0,
+          "transcript": "That's the possibility. This is customer-supported production use, although performance when switching tasks still needs establishing. The new capability is two interchangeable robots covering two receiving jobs. For warehouse leaders, that opens a route to higher equipment utilization without buying a dedicated machine for every step."
+        }
+      ],
+      "match": 1.0,
+      "result": "ok",
+      "seconds": 20.9
+    },
+    {
+      "id": 10,
+      "speaker": "host",
+      "voice": "marin",
+      "file": "010-host.mp3",
+      "takes": [
+        {
+          "attempt": 1,
+          "match": 1.0,
+          "transcript": "Reuse also matters across construction sites. SOLV Energy is extending robotic solar installation across three projects."
+        }
+      ],
+      "match": 1.0,
+      "result": "ok",
+      "seconds": 8.3
+    },
+    {
+      "id": 11,
+      "speaker": "expert",
+      "voice": "cedar",
+      "file": "011-expert.mp3",
+      "takes": [
+        {
+          "attempt": 1,
+          "match": 1.0,
+          "transcript": "Its relationship with Gritt now spans a 200-megawatt installation programme. The work began with one machine placing about 1,300 solar modules in 2024. The significant change is repeat deployment across progressively larger projects, with the construction customer confirming the relationship."
+        }
+      ],
+      "match": 1.0,
+      "result": "ok",
+      "seconds": 18.85
+    },
+    {
+      "id": 12,
+      "speaker": "host",
+      "voice": "marin",
+      "file": "012-host.mp3",
+      "takes": [
+        {
+          "attempt": 1,
+          "match": 1.0,
+          "transcript": "So how much of that 200 megawatts has actually been installed robotically?"
+        }
+      ],
+      "match": 1.0,
+      "result": "ok",
+      "seconds": 5.0
+    },
+    {
+      "id": 13,
+      "speaker": "expert",
+      "voice": "cedar",
+      "file": "013-expert.mp3",
+      "takes": [
+        {
+          "attempt": 1,
+          "match": 1.0,
+          "transcript": "The figure describes ongoing programme scope; corrected reporting makes clear it isn't completed output. These robots place modules within a broader construction workflow. Repeated use shows the customer is extending the approach beyond its initial trial."
+        }
+      ],
+      "match": 1.0,
+      "result": "ok",
+      "seconds": 15.35
+    },
+    {
+      "id": 14,
+      "speaker": "host",
+      "voice": "marin",
+      "file": "014-host.mp3",
+      "takes": [
+        {
+          "attempt": 1,
+          "match": 1.0,
+          "transcript": "Three projects establish repeat use. For construction leaders, the strategic question is whether module placement can shorten the whole schedule. Boston Dynamics gives us a closer look at what completing a workflow requires."
+        }
+      ],
+      "match": 1.0,
+      "result": "ok",
+      "seconds": 13.4
+    },
+    {
+      "id": 15,
+      "speaker": "host",
+      "voice": "marin",
+      "file": "015-host.mp3",
+      "takes": [
+        {
+          "attempt": 1,
+          "match": 1.0,
+          "transcript": "Atlas completed 98 percent of part sequences, with human help about every 20 minutes. How do those numbers fit together?"
+        }
+      ],
+      "match": 1.0,
+      "result": "ok",
+      "seconds": 8.25
+    },
+    {
+      "id": 16,
+      "speaker": "expert",
+      "voice": "cedar",
+      "file": "016-expert.mp3",
+      "takes": [
+        {
+          "attempt": 1,
+          "match": 1.0,
+          "transcript": "The completion figure includes human assistance. Boston Dynamics connected factory orders, part retrieval, barcode scanning, placement and completion reporting. Most interventions were spoken corrections. It's useful evidence about the work around the robot, including the attention an operator needs to provide."
+        }
+      ],
+      "match": 1.0,
+      "result": "ok",
+      "seconds": 17.75
+    },
+    {
+      "id": 17,
+      "speaker": "host",
+      "voice": "marin",
+      "file": "017-host.mp3",
+      "takes": [
+        {
+          "attempt": 1,
+          "match": 1.0,
+          "transcript": "What would stop a factory moving this straight into production?"
+        }
+      ],
+      "match": 1.0,
+      "result": "ok",
+      "seconds": 3.5
+    },
+    {
+      "id": 18,
+      "speaker": "expert",
+      "voice": "cedar",
+      "file": "018-expert.mp3",
+      "takes": [
+        {
+          "attempt": 1,
+          "match": 1.0,
+          "transcript": "Speed is one constraint: the company says behavior is still too slow and targets roughly twice the speed. These are vendor-measured results from a factory-representative test, not live production. The advance is a connected, measured workflow. For factory staffing, completion rates only become useful alongside the human attention needed to achieve them."
+        }
+      ],
+      "match": 1.0,
+      "result": "ok",
+      "seconds": 20.55
+    },
+    {
+      "id": 19,
+      "speaker": "host",
+      "voice": "marin",
+      "file": "019-host.mp3",
+      "takes": [
+        {
+          "attempt": 1,
+          "match": 1.0,
+          "transcript": "That same gap between making progress and finishing work runs through Physical Intelligence's new robot model."
+        }
+      ],
+      "match": 1.0,
+      "result": "ok",
+      "seconds": 6.3
+    },
+    {
+      "id": 20,
+      "speaker": "expert",
+      "voice": "cedar",
+      "file": "020-expert.mp3",
+      "takes": [
+        {
+          "attempt": 1,
+          "match": 1.0,
+          "transcript": "The company demonstrated multi-step wire-harness assembly and parts kitting. That's relevant to factories and fulfilment operations, where a robot must connect actions and follow detailed instructions. Reuters also reported more than one and a half billion dollars in new financing, citing a person familiar with the transaction."
+        }
+      ],
+      "match": 1.0,
+      "result": "ok",
+      "seconds": 17.55
+    },
+    {
+      "id": 21,
+      "speaker": "host",
+      "voice": "marin",
+      "file": "021-host.mp3",
+      "takes": [
+        {
+          "attempt": 1,
+          "match": 1.0,
+          "transcript": "Can it now finish those assembly jobs reliably?"
+        }
+      ],
+      "match": 1.0,
+      "result": "ok",
+      "seconds": 3.35
+    },
+    {
+      "id": 22,
+      "speaker": "expert",
+      "voice": "cedar",
+      "file": "022-expert.mp3",
+      "takes": [
+        {
+          "attempt": 1,
+          "match": 1.0,
+          "transcript": "That hasn't been established: these are internally measured demonstrations, with no independent replication established. The company reports better progress through tasks, which doesn't tell us how many acceptable finished products emerge. The advance is linking more actions into assembly and packing workflows. For operations leaders, finished-product quality remains the relevant measure of useful output."
+        }
+      ],
+      "match": 1.0,
+      "result": "ok",
+      "seconds": 21.8
+    },
+    {
+      "id": 23,
+      "speaker": "host",
+      "voice": "marin",
+      "file": "023-host.mp3",
+      "takes": [
+        {
+          "attempt": 1,
+          "match": 1.0,
+          "transcript": "Connecting actions also takes software that coordinates a whole site. That's behind Körber's agreement with Infios."
+        }
+      ],
+      "match": 1.0,
+      "result": "ok",
+      "seconds": 6.85
+    },
+    {
+      "id": 24,
+      "speaker": "expert",
+      "voice": "cedar",
+      "file": "024-expert.mp3",
+      "takes": [
+        {
+          "attempt": 1,
+          "match": 1.0,
+          "transcript": "Körber has signed a binding agreement to acquire Infios's Global Solutions business. It employs about 600 people across Europe and supplies software for highly automated warehouses. The move brings specialized software closer to Körber's integration and automation operation."
+        }
+      ],
+      "match": 1.0,
+      "result": "ok",
+      "seconds": 18.7
+    },
+    {
+      "id": 25,
+      "speaker": "host",
+      "voice": "marin",
+      "file": "025-host.mp3",
+      "takes": [
+        {
+          "attempt": 1,
+          "match": 1.0,
+          "transcript": "For a warehouse operator, does this change who's responsible when software and equipment don't work together?"
+        }
+      ],
+      "match": 1.0,
+      "result": "ok",
+      "seconds": 5.95
+    },
+    {
+      "id": 26,
+      "speaker": "expert",
+      "voice": "cedar",
+      "file": "026-expert.mp3",
+      "takes": [
+        {
+          "attempt": 1,
+          "match": 1.0,
+          "transcript": "It could bring customized software, automation and lifecycle support under closer responsibility. Infios keeps its core subscription software portfolio and mobile-robot capabilities. Both parties confirm the agreement, which still needs regulatory approval. The planned transfer concentrates site-specific integration expertise inside Körber. For automated warehouses, supplier accountability is becoming part of the operating model."
+        }
+      ],
+      "match": 1.0,
+      "result": "ok",
+      "seconds": 25.95
+    },
+    {
+      "id": 27,
+      "speaker": "host",
+      "voice": "marin",
+      "file": "027-host.mp3",
+      "takes": [
+        {
+          "attempt": 1,
+          "match": 1.0,
+          "transcript": "Supplier responsibility also includes proving machinery meets the rules. The European Commission has adopted roughly 800 machinery standards."
+        }
+      ],
+      "match": 1.0,
+      "result": "ok",
+      "seconds": 8.65
+    },
+    {
+      "id": 28,
+      "speaker": "expert",
+      "voice": "cedar",
+      "file": "028-expert.mp3",
+      "takes": [
+        {
+          "attempt": 1,
+          "match": 1.0,
+          "transcript": "They support the Machinery Regulation applying from January 20, 2027. The package gives manufacturers common technical routes to demonstrate compliance for robots, production machinery and other equipment. It also includes cybersecurity provisions covering tampering that could compromise safety functions."
+        }
+      ],
+      "match": 1.0,
+      "result": "ok",
+      "seconds": 17.95
+    },
+    {
+      "id": 29,
+      "speaker": "host",
+      "voice": "marin",
+      "file": "029-host.mp3",
+      "takes": [
+        {
+          "attempt": 1,
+          "match": 1.0,
+          "transcript": "Does following one of these standards clear the whole machine?"
+        }
+      ],
+      "match": 1.0,
+      "result": "ok",
+      "seconds": 3.4
+    },
+    {
+      "id": 30,
+      "speaker": "expert",
+      "voice": "cedar",
+      "file": "030-expert.mp3",
+      "takes": [
+        {
+          "attempt": 1,
+          "match": 1.0,
+          "transcript": "It provides a presumption of compliance only for the requirements that standard covers. The Commission confirms adoption; final published references will determine product-specific coverage. Official Journal publication is scheduled for December 31. The new milestone is the supporting standards package, with publication still ahead."
+        }
+      ],
+      "match": 1.0,
+      "result": "ok",
+      "seconds": 19.25
+    },
+    {
+      "id": 31,
+      "speaker": "host",
+      "voice": "marin",
+      "file": "031-host.mp3",
+      "takes": [
+        {
+          "attempt": 1,
+          "match": 1.0,
+          "transcript": "For 2027 procurement, ask suppliers to map standards to each applicable requirement. That machinery assessment sits alongside a different kind of assurance: LG's robot-software certification."
+        }
+      ],
+      "match": 1.0,
+      "result": "ok",
+      "seconds": 12.5
+    },
+    {
+      "id": 32,
+      "speaker": "expert",
+      "voice": "cedar",
+      "file": "032-expert.mp3",
+      "takes": [
+        {
+          "attempt": 1,
+          "match": 1.0,
+          "transcript": "UL Solutions has independently confirmed its first certification of industrial robot AI software under UL 3115. LG's software was assessed for reliability, risk management, transparency and safeguards throughout development and operation. That includes how people oversee it and how it's monitored after deployment."
+        }
+      ],
+      "match": 1.0,
+      "result": "ok",
+      "seconds": 20.05
+    },
+    {
+      "id": 33,
+      "speaker": "host",
+      "voice": "marin",
+      "file": "033-host.mp3",
+      "takes": [
+        {
+          "attempt": 1,
+          "match": 1.0,
+          "transcript": "How far does that certificate carry into an actual factory installation?"
+        }
+      ],
+      "match": 1.0,
+      "result": "ok",
+      "seconds": 3.9
+    },
+    {
+      "id": 34,
+      "speaker": "expert",
+      "voice": "cedar",
+      "file": "034-expert.mp3",
+      "takes": [
+        {
+          "attempt": 1,
+          "match": 1.0,
+          "transcript": "It covers the AI software and its processes; mechanical, electrical and installation safety need separate evaluation. LG also cites a production-line proof of concept. The confirmed milestone is independent AI-software assurance for industrial robots. For manufacturers, maintaining traceable evidence through software updates could become an ongoing supplier responsibility."
+        }
+      ],
+      "match": 1.0,
+      "result": "ok",
+      "seconds": 23.85
+    },
+    {
+      "id": 35,
+      "speaker": "host",
+      "voice": "marin",
+      "file": "035-host.mp3",
+      "takes": [
+        {
+          "attempt": 1,
+          "match": 1.0,
+          "transcript": "This week's progress is broader work from the same machines, alongside clearer evidence of their limits. Scaling depends on fitting capability, supervision and assurance together. What's the immediate thing to watch?"
+        }
+      ],
+      "match": 1.0,
+      "result": "ok",
+      "seconds": 12.95
+    },
+    {
+      "id": 36,
+      "speaker": "expert",
+      "voice": "cedar",
+      "file": "036-expert.mp3",
+      "takes": [
+        {
+          "attempt": 1,
+          "match": 1.0,
+          "transcript": "The European standards publication scheduled for December 31. Its final references matter for machinery qualification ahead of January's regulatory change."
+        }
+      ],
+      "match": 1.0,
+      "result": "ok",
+      "seconds": 9.6
+    },
+    {
+      "id": 37,
+      "speaker": "host",
+      "voice": "marin",
+      "file": "037-host.mp3",
+      "takes": [
+        {
+          "attempt": 1,
+          "match": 1.0,
+          "transcript": "Thanks for listening to Industrial AI Weekly. See you next Friday."
+        }
+      ],
+      "match": 1.0,
+      "result": "ok",
+      "seconds": 3.5
+    }
+  ]
+}
