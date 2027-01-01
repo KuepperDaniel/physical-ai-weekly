@@ -1,18 +1,18 @@
 {
   "episode_number": 10,
-  "title": "From Robot Capability to Industrial Adoption",
-  "generated_at": "2026-12-25T08:44:34.186+01:00",
+  "title": "Twenty Hours Is a Start",
+  "generated_at": "2027-01-01T08:42:02.635+01:00",
   "research_diagnostics": {
     "scan_calls": 3,
     "scan_calls_parsed": 3,
-    "scan_searches": 55,
+    "scan_searches": 66,
     "raw_candidates": 36,
-    "longlist_count": 31,
+    "longlist_count": 30,
     "lanes_searched": [
-      "Humanoid and general-purpose robots doing real work in factories or warehouses",
-      "Industrial robot arms, collaborative robots and automation vendors",
-      "Warehouse, fulfilment and logistics automation",
-      "Mining, construction, ports, agriculture and energy automation",
+      "1. Humanoid and general-purpose robots doing real work in factories or warehouses",
+      "2. Industrial robot arms, collaborative robots and automation vendors",
+      "3. Warehouse, fulfilment and logistics automation",
+      "4. Mining, construction, ports, agriculture and energy automation",
       "AI models and software for robots aimed at industrial tasks",
       "Deployments and rollouts announced by companies that use the technology",
       "Funding rounds, acquisitions, partnerships and joint ventures",
@@ -23,10 +23,10 @@
       "Research papers and open-source releases with near-term industrial relevance"
     ],
     "scan_parse_ok": true,
-    "deepen_searches": 16,
+    "deepen_searches": 23,
     "deepen_status": "completed",
     "text_fields_with_links_stripped": 0,
-    "final_story_count": 9
+    "final_story_count": 7
   },
   "audit": {
     "status": "ok",
@@ -38,74 +38,58 @@
       "story_selection": {
         "status": "ok",
         "max_stories": 7,
-        "considered": 9,
-        "kept_count": 6,
+        "considered": 7,
+        "kept_count": 3,
         "kept": [
           {
             "rank": 1,
-            "research_rank": 3,
-            "title": "HII validates autonomous robotic blasting at Ingalls Shipbuilding",
+            "research_rank": 2,
+            "title": "South Korea issues guidance for humanoids working beside people without fences",
             "story_of_the_week": true,
-            "reason": "HII's customer-confirmed acceptance makes hazardous, variable shipyard work the week's strongest industrial adoption story, with a retrofit approach relevant to existing facilities."
+            "reason": "South Korea’s official guidance has the clearest immediate relevance to workplace design, purchasing requirements and safety responsibilities, without granting blanket approval for unfenced robots."
           },
           {
             "rank": 2,
-            "research_rank": 5,
-            "title": "South Korea links robot procurement to a ₩1.2 trillion manufacturing investment MOU",
+            "research_rank": 1,
+            "title": "Xiaomi reports 3,294 boxes folded during a 20-hour autonomous factory test",
             "story_of_the_week": false,
-            "reason": "South Korea's planned procurement and domestic-component conditions give industrial suppliers a concrete sourcing and market-development signal, despite spending and contracts remaining prospective."
+            "reason": "Xiaomi’s sustained test in its own factory gives operators a concrete deployment story, provided the reported output is not confused with proven reliability or payback."
           },
           {
             "rank": 3,
-            "research_rank": 2,
-            "title": "Mujin secures $168 million and adds a North American automation-financing partnership",
+            "research_rank": 7,
+            "title": "Youibot postpones Hong Kong listing and returns subscription funds",
             "story_of_the_week": false,
-            "reason": "Mujin's financing and Tokyo Century partnership matter because equipment-financing arrangements could change how North American customers procure integrated automation."
-          },
-          {
-            "rank": 4,
-            "research_rank": 4,
-            "title": "Foxconn and Kawasaki sign MOU for a Taiwan AI robotics venture",
-            "story_of_the_week": false,
-            "reason": "Foxconn and Kawasaki's proposed venture could reshape industrial supplier choices by combining electronics manufacturing, robot engineering and integration, though investment and customer commitments remain unspecified."
-          },
-          {
-            "rank": 5,
-            "research_rank": 8,
-            "title": "Daiwa House and SoftBank begin humanoid trials for raised-floor installation",
-            "story_of_the_week": false,
-            "reason": "Daiwa House's task-specific construction trials reveal where a major contractor is directing automation effort and how it intends to evaluate safety and quality."
-          },
-          {
-            "rank": 6,
-            "research_rank": 1,
-            "title": "OpenAI opens Voyager partnerships and demonstrates GPT-Ada on factory tasks",
-            "story_of_the_week": false,
-            "reason": "OpenAI's recruitment of robotics partners introduces a consequential potential supplier for robot builders, although the demonstrations do not establish a purchasable factory controller."
+            "reason": "The documented listing postponement makes supplier financing a concrete procurement concern without implying insolvency or a wider robotics-market collapse."
           }
         ],
         "cut": [
           {
+            "research_rank": 3,
+            "title": "China consults on a proposed mandatory humanoid safety standard",
+            "reason": "China’s consultation has less immediate purchasing impact than South Korea’s issued guidance and would repeat the episode’s humanoid-safety theme."
+          },
+          {
+            "research_rank": 4,
+            "title": "OpenMOSS publishes simulation-trained robot agent with physical-arm transfer results",
+            "reason": "The simulation-training approach is interesting, but the small author-measured physical test offers too little evidence of operational savings to displace the stronger business stories."
+          },
+          {
+            "research_rank": 5,
+            "title": "CiDi reports accepted underground haulage project without onboard safety drivers",
+            "reason": "The unnamed customer, vendor-only acceptance claim and critic’s overclaim warning leave too little support for a consequential underground-haulage deployment story."
+          },
+          {
             "research_rank": 6,
-            "title": "RoboSense starts shipping 3D industrial safety lidar with reported TÜV certification",
-            "reason": "This component launch has less decision-making weight than the selected procurement, financing and customer stories, with certification and delivery claims still supported only by the manufacturer."
-          },
-          {
-            "research_rank": 7,
-            "title": "Datum research matches a larger robot-use model with sharply lower estimated training compute",
-            "reason": "The estimated training-compute savings do not yet establish lower industrial deployment costs, giving this research less immediate business consequence than the selected stories."
-          },
-          {
-            "research_rank": 9,
-            "title": "White House completes review of the FAA's beyond-visual-line-of-sight drone rule",
-            "reason": "Review completion changes neither operating permissions nor known compliance requirements, so this procedural milestone loses out to announcements with clearer procurement or supplier implications."
+            "title": "Dexmal releases an open 5B robot model with single-GPU inference",
+            "reason": "An open model with single-GPU inference is useful to developers, but laboratory benchmarks do not establish a meaningful change in industrial automation costs or supplier choices."
           }
         ]
       }
     },
     "link_check_summary": {
-      "reachable": 18,
-      "blocked": 0,
+      "reachable": 13,
+      "blocked": 1,
       "dead": 0,
       "error": 0,
       "unreachable": 0,
@@ -122,12 +106,9 @@
     "parse_ok": true
   },
   "covered_story_ranks": [
-    1,
-    3,
-    4,
     2,
-    5,
-    6
+    1,
+    3
   ],
   "ai_disclosure_after_segment": 3
 }

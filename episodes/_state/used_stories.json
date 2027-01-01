@@ -479,6 +479,24 @@
       "url": "https://openai.com/index/voyager/",
       "episode": 10,
       "week": "2026-12-25"
+    },
+    {
+      "title": "South Korea issues guidance for humanoids working beside people without fences",
+      "url": "https://m.korea.kr/briefing/pressReleaseView.do?newsId=156795700&pWise=mSub&pWiseSub=C5",
+      "episode": 10,
+      "week": "2027-01-01"
+    },
+    {
+      "title": "Xiaomi reports 3,294 boxes folded during a 20-hour autonomous factory test",
+      "url": "https://robotics.xiaomi.com/xiaomi-robotics-2.html",
+      "episode": 10,
+      "week": "2027-01-01"
+    },
+    {
+      "title": "Youibot postpones Hong Kong listing and returns subscription funds",
+      "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1228/2026122801171.pdf",
+      "episode": 10,
+      "week": "2027-01-01"
     }
   ]
 }
