@@ -1,0 +1,380 @@
+{
+  "model": "gpt-realtime-2.1-mini",
+  "voiced": 23,
+  "ok": 23,
+  "accepted_with_warning": 0,
+  "failed_or_drifted": 0,
+  "accept_match": 0.92,
+  "floor_match": 0.8,
+  "seconds_taken": 25.9,
+  "lines": [
+    {
+      "id": 1,
+      "speaker": "host",
+      "voice": "marin",
+      "file": "001-host.mp3",
+      "takes": [
+        {
+          "attempt": 1,
+          "match": 1.0,
+          "transcript": "Two Xiaomi robots folded nearly 3,300 parts containers during a twenty-hour factory trial. This week, it's about what makes robots ready for industrial work."
+        }
+      ],
+      "match": 1.0,
+      "result": "ok",
+      "seconds": 10.6
+    },
+    {
+      "id": 2,
+      "speaker": "host",
+      "voice": "marin",
+      "file": "002-host.mp3",
+      "takes": [
+        {
+          "attempt": 1,
+          "match": 1.0,
+          "transcript": "Welcome to Industrial AI Weekly. I'm Sarah, and joining me is Daniel."
+        }
+      ],
+      "match": 1.0,
+      "result": "ok",
+      "seconds": 5.1
+    },
+    {
+      "id": 3,
+      "speaker": "expert",
+      "voice": "cedar",
+      "file": "003-expert.mp3",
+      "takes": [
+        {
+          "attempt": 1,
+          "match": 1.0,
+          "transcript": "Hi, everyone. I'm Daniel. We've got performance, safety and financing to unpack."
+        }
+      ],
+      "match": 1.0,
+      "result": "ok",
+      "seconds": 6.1
+    },
+    {
+      "id": 4,
+      "speaker": "host",
+      "voice": "marin",
+      "file": "004-host.mp3",
+      "takes": [
+        {
+          "attempt": 1,
+          "match": 1.0,
+          "transcript": "Before we start, a quick note: to spare you our German accents, the voices you're hearing are AI-generated."
+        }
+      ],
+      "match": 1.0,
+      "result": "ok",
+      "seconds": 6.55
+    },
+    {
+      "id": 5,
+      "speaker": "expert",
+      "voice": "cedar",
+      "file": "005-expert.mp3",
+      "takes": [
+        {
+          "attempt": 1,
+          "match": 1.0,
+          "transcript": "Let's go!"
+        }
+      ],
+      "match": 1.0,
+      "result": "ok",
+      "seconds": 1.0
+    },
+    {
+      "id": 6,
+      "speaker": "host",
+      "voice": "marin",
+      "file": "006-host.mp3",
+      "takes": [
+        {
+          "attempt": 1,
+          "match": 1.0,
+          "transcript": "Xiaomi's twenty-hour run: what actually happened on the factory floor?"
+        }
+      ],
+      "match": 1.0,
+      "result": "ok",
+      "seconds": 3.95
+    },
+    {
+      "id": 7,
+      "speaker": "expert",
+      "voice": "cedar",
+      "file": "007-expert.mp3",
+      "takes": [
+        {
+          "attempt": 1,
+          "match": 1.0,
+          "transcript": "Xiaomi introduced new general-purpose robot software and reported two robots folding reusable parts containers. They completed 3,294 over twenty continuous hours at its electric-vehicle factory. That puts sustained material handling at the center of the announcement."
+        }
+      ],
+      "match": 1.0,
+      "result": "ok",
+      "seconds": 16.35
+    },
+    {
+      "id": 8,
+      "speaker": "host",
+      "voice": "marin",
+      "file": "008-host.mp3",
+      "takes": [
+        {
+          "attempt": 1,
+          "match": 1.0,
+          "transcript": "Twenty hours sounds substantial. Does that tell a factory manager how productive these robots are?"
+        }
+      ],
+      "match": 1.0,
+      "result": "ok",
+      "seconds": 5.35
+    },
+    {
+      "id": 9,
+      "speaker": "expert",
+      "voice": "cedar",
+      "file": "009-expert.mp3",
+      "takes": [
+        {
+          "attempt": 1,
+          "match": 1.0,
+          "transcript": "It gives them an output count over a sustained run. It's a company-reported trial without independent validation, and human intervention frequency is still unclear. The commercial comparison is accepted output and total operating cost against a simpler, dedicated solution."
+        }
+      ],
+      "match": 1.0,
+      "result": "ok",
+      "seconds": 15.8
+    },
+    {
+      "id": 10,
+      "speaker": "host",
+      "voice": "marin",
+      "file": "010-host.mp3",
+      "takes": [
+        {
+          "attempt": 1,
+          "match": 1.0,
+          "transcript": "So the advance is a sustained factory handling trial using Xiaomi's new software. For changing material-handling jobs, flexibility has to earn its place alongside dedicated automation."
+        }
+      ],
+      "match": 1.0,
+      "result": "ok",
+      "seconds": 11.3
+    },
+    {
+      "id": 11,
+      "speaker": "expert",
+      "voice": "cedar",
+      "file": "011-expert.mp3",
+      "takes": [
+        {
+          "attempt": 1,
+          "match": 1.0,
+          "transcript": "And putting that flexibility beside workers brings us to South Korea's new humanoid safety guidance."
+        }
+      ],
+      "match": 1.0,
+      "result": "ok",
+      "seconds": 6.55
+    },
+    {
+      "id": 12,
+      "speaker": "host",
+      "voice": "marin",
+      "file": "012-host.mp3",
+      "takes": [
+        {
+          "attempt": 1,
+          "match": 1.0,
+          "transcript": "South Korea's industry and labor ministries have explained when humanoids can work without fences. What does that allow?"
+        }
+      ],
+      "match": 1.0,
+      "result": "ok",
+      "seconds": 7.45
+    },
+    {
+      "id": 13,
+      "speaker": "expert",
+      "voice": "cedar",
+      "file": "013-expert.mp3",
+      "takes": [
+        {
+          "attempt": 1,
+          "match": 1.0,
+          "transcript": "Shared workspaces are conditional on risk assessment, safeguards and existing workplace-safety duties. Significant collision or tipping risks still require separation or access controls. The guidance covers both walking and wheeled humanoids, with practical examples and workplace checklists."
+        }
+      ],
+      "match": 1.0,
+      "result": "ok",
+      "seconds": 17.2
+    },
+    {
+      "id": 14,
+      "speaker": "host",
+      "voice": "marin",
+      "file": "014-host.mp3",
+      "takes": [
+        {
+          "attempt": 1,
+          "match": 1.0,
+          "transcript": "Who's responsible for making that work inside a warehouse?"
+        }
+      ],
+      "match": 1.0,
+      "result": "ok",
+      "seconds": 3.15
+    },
+    {
+      "id": 15,
+      "speaker": "expert",
+      "voice": "cedar",
+      "file": "015-expert.mp3",
+      "takes": [
+        {
+          "attempt": 1,
+          "match": 1.0,
+          "transcript": "Manufacturers and installers address the machine's built-in safety and provide information. Employers assess the workplace, train workers and establish procedures. The ministries' published guidance is voluntary; it doesn't certify any individual robot."
+        }
+      ],
+      "match": 1.0,
+      "result": "ok",
+      "seconds": 14.95
+    },
+    {
+      "id": 16,
+      "speaker": "host",
+      "voice": "marin",
+      "file": "016-host.mp3",
+      "takes": [
+        {
+          "attempt": 1,
+          "match": 1.0,
+          "transcript": "There's now a humanoid-specific framework for planning shared workspaces. For operators, safety responsibilities belong in pilot design, before equipment arrives. That brings us to another deployment dependency: the supplier's financing, and Youibot's postponed listing."
+        }
+      ],
+      "match": 1.0,
+      "result": "ok",
+      "seconds": 21.45
+    },
+    {
+      "id": 17,
+      "speaker": "expert",
+      "voice": "cedar",
+      "file": "017-expert.mp3",
+      "takes": [
+        {
+          "attempt": 1,
+          "match": 1.0,
+          "transcript": "Youibot postponed its planned Hong Kong listing, citing current market conditions. Its exchange filing says no shares will be allotted and subscription money will be refunded. China Fund News puts the intended fundraising at roughly 560 million Hong Kong dollars."
+        }
+      ],
+      "match": 1.0,
+      "result": "ok",
+      "seconds": 15.45
+    },
+    {
+      "id": 18,
+      "speaker": "host",
+      "voice": "marin",
+      "file": "018-host.mp3",
+      "takes": [
+        {
+          "attempt": 1,
+          "match": 1.0,
+          "transcript": "Why does a postponed listing matter to someone running a factory?"
+        }
+      ],
+      "match": 1.0,
+      "result": "ok",
+      "seconds": 3.95
+    },
+    {
+      "id": 19,
+      "speaker": "expert",
+      "voice": "cedar",
+      "file": "019-expert.mp3",
+      "takes": [
+        {
+          "attempt": 1,
+          "match": 1.0,
+          "transcript": "Youibot supplies mobile robots that handle objects for logistics and inspection. Those systems need engineering, delivery and ongoing support. The filing confirms the postponement, but its effect on delivery capacity is unknown. It doesn't establish insolvency or canceled customer projects."
+        }
+      ],
+      "match": 1.0,
+      "result": "ok",
+      "seconds": 16.7
+    },
+    {
+      "id": 20,
+      "speaker": "host",
+      "voice": "marin",
+      "file": "020-host.mp3",
+      "takes": [
+        {
+          "attempt": 1,
+          "match": 1.0,
+          "transcript": "So this is planned financing that hasn't happened. A capable robot and a supplier's capacity to support it are separate business questions."
+        }
+      ],
+      "match": 1.0,
+      "result": "ok",
+      "seconds": 9.15
+    },
+    {
+      "id": 21,
+      "speaker": "expert",
+      "voice": "cedar",
+      "file": "021-expert.mp3",
+      "takes": [
+        {
+          "attempt": 1,
+          "match": 1.0,
+          "transcript": "For industrial buyers, project funding and milestone payments deserve attention alongside technical capability. That's also where these three developments connect: performance, safe deployment and supplier resilience all shape whether automation reaches the floor."
+        }
+      ],
+      "match": 1.0,
+      "result": "ok",
+      "seconds": 16.3
+    },
+    {
+      "id": 22,
+      "speaker": "host",
+      "voice": "marin",
+      "file": "022-host.mp3",
+      "takes": [
+        {
+          "attempt": 1,
+          "match": 1.0,
+          "transcript": "We've got a longer factory trial, clearer workplace guidance and a financing setback. Watch South Korea's planned January industry briefing for practical detail on applying its guidance at individual sites."
+        }
+      ],
+      "match": 1.0,
+      "result": "ok",
+      "seconds": 12.5
+    },
+    {
+      "id": 23,
+      "speaker": "host",
+      "voice": "marin",
+      "file": "023-host.mp3",
+      "takes": [
+        {
+          "attempt": 1,
+          "match": 1.0,
+          "transcript": "Thanks for listening to Industrial AI Weekly. See you next Friday."
+        }
+      ],
+      "match": 1.0,
+      "result": "ok",
+      "seconds": 3.75
+    }
+  ]
+}
